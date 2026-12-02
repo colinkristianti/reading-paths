@@ -3,8 +3,8 @@ import path from 'node:path';
 // A single review file for environments that cannot start a local HTTP server.
 // Each module keeps its private scope; the deployed site still uses ES modules.
 const root=process.cwd();
-const out=path.resolve(root,'../output/Reading_Paths_手機版_v3_本機預覽.html');
-const names=['engine','content','journey','question-bank','question-engine','draft-views','audio'];
+const out=path.resolve(root,'../output/One_Character_Many_Sounds_v4_本機預覽.html');
+const names=['engine','content','journey','question-bank','question-engine','draft-views','audio','tbcl-hanzi-order'];
 const symbol=n=>'__'+n.replaceAll('-','_');
 const raw=JSON.parse(await fs.readFile('dist/audio-manifest.json','utf8'));
 const clean=JSON.parse(await fs.readFile('dist/clean-audio-manifest.json','utf8'));
@@ -25,7 +25,7 @@ for(const name of names){
 }
 let app=await fs.readFile('dist/app.mjs','utf8');
 app=app.replaceAll(/import\{([^}]+)\}from'\.\/([^']+)\.mjs';/g,(_,bindings,name)=>`const{${bindings.replaceAll(/\s+as\s+/g,':')}}=${symbol(name)};`)
- .replaceAll('reading-paths-v1','reading-paths-mobile-preview-v3')
+ .replaceAll('reading-paths-v1','reading-paths-mobile-preview-v4')
  .replaceAll('./audio/README.md','https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_concised_download.html')
  .replaceAll('./audio/LICENSE-MOE.pdf','https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_concised_download.html');
 const script=(bundled+app).replaceAll(/<\/script/gi,'<\\/script');
@@ -33,6 +33,6 @@ const css=(await fs.readFile('dist/styles.css','utf8')).replace(/^@import[^\n]+\
 let html=await fs.readFile('dist/index.html','utf8');
 html=html.replace('<link rel="stylesheet" href="./styles.css">',()=>`<style>${css}</style>`)
  .replace('<script type="module" src="./app.mjs"></script>',()=>`<script type="module">${script}</script>`)
- .replace('<title>Reading Paths · 一字多讀</title>','<title>Reading Paths · Mobile v3 local preview</title>');
+ .replace('<title>Reading Paths · 一字多讀</title>','<title>One Character, Many Sounds · local v4 preview</title>');
 await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
 console.log(`${out}\n${Buffer.byteLength(html)} bytes; ${Object.keys(manifest).length} approved clean audio keys. Browser voice required for device speech.`);

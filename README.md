@@ -1,25 +1,31 @@
-# One Character, Many Sounds
+# Reading Paths
 
-A mobile-first Traditional Chinese heteronym learning prototype for adult learners whose first language is English. The v4 GitHub Pages release is a team trial of the guided onboarding, level check, character path, and the sample lesson for 好.
+A mobile-first Traditional Chinese heteronym learning prototype for adult learners whose first language is English. Built as static ES modules for GitHub Pages. No paid API, backend account or build dependency is required.
 
-## Try the flow
+For the complete internal candidate walkthrough, see [TEAM-PREVIEW.md](TEAM-PREVIEW.md) and open the generated [standalone team preview](../output/One_Character_Many_Sounds_Team_Preview.html). It includes the current 190-character review catalog and is not a student release.
 
-1. Enter a nickname and read the short guide.
-2. Complete the 20-question placement check. It suggests a starting point; it is not an official TBCL certification.
-3. Explore the character path and try the guided lesson.
+The existing platform's current internal update uses topic → TBCL stage → character → chosen reading paths. Topic suggestions, coverage counts, sorting rules, and unclassified characters are documented in [TOPIC-MAPPING-NOTES.md](TOPIC-MAPPING-NOTES.md). Candidate content remains editorially marked for team review.
 
-The app saves a nickname and learning progress in the current browser on the current device. There is no account, cloud sync, or backup transfer. Clearing browser storage may remove saved progress.
+v3 was published to GitHub Pages on 2026-11-05 (main commit 82bf3800e9b3bedf09491fd95eeb15d226f20eac; Actions run 41988042209 succeeded). See [V3-REVIEW.md](V3-REVIEW.md) for scope and limits, [QA.md](QA.md) for verification status, and [AUDIO-SETUP.md](AUDIO-SETUP.md) for free device speech and future recording preparation.
 
-## Scope and content status
+- Learn → character, word, sentence cards; guided unlocks and Free explore.
+- Review → missed learning connections, with a separate draft-bank review entry.
+- Progress → normal practice accuracy, quiz averages and completed character checks.
+- Profile → starting check / retake, preferred name and stage, display and audio settings, backup export / import.
+- Team question bank → 320 original questions, 15 separate revisions; starting check → 20 original questions. All remain unvalidated drafts. Seven known problematic/missing keys and written listening previews are unscored. Draft records never alter normal metrics or unlocks.
 
-This is a team preview, not a complete course. The guided lesson for 好 is a staged experience prototype; lesson content and word/sentence examples still require editorial review. The other path nodes are previews and should not be treated as completed lessons. Character ordering uses a local TBCL/corpus-frequency candidate file and is subject to content review.
+The five sample lessons and two COCT sentence candidates remain unchanged; importing the complete question bank does not create a complete course. Existing `reading-paths-v1` progress migrates without clearing records. Storage is local to this browser; no cloud synchronization.
 
-Audio currently uses the available device/browser voice and has not been replaced with OpenAI TTS. Pronunciation quality can vary by device. The app does not record or score speaking practice.
+## Checks
 
-## Project files
+Run `node tests.mjs`, then `node prepare-audio.mjs`. The latter validates optional approved clean recordings without downloading dictionary narration or calling a speech provider. Run `node build-preview.mjs` to write a standalone review HTML file into the parent output directory. Controller tests use a small DOM stub and are not a substitute for browser/phone QA.
 
-- `dist/` contains the GitHub Pages site.
-- `tests.mjs` and `prepare-audio.mjs` are run by the Pages workflow on pushes to `main`.
-- `CONTENT-CONTRACT.md` documents the lesson data format and source rules.
+Serve `dist` over HTTP for production testing, or use the generated review file. Commit source files to the existing GitHub repository. The existing Pages workflow runs tests and deploys `dist` from main.
 
-The Pages workflow deploys `dist` from `main` after its automated checks pass.
+## Sources
+
+Original quiz: https://docs.google.com/spreadsheets/d/1Hf69uYxFku7LTxb99fbIrpBX8lhj1Ygs/edit?gid=2098312416
+
+Starting check and revisions: https://docs.google.com/spreadsheets/d/1aT3f-NLhmql6XZyL2HadYzCgVe3eVXflWZ8qRaxvV68/edit
+
+Each imported question retains its source row, original wording, key, fingerprint and review notes. Team question sentences are not COCT quotations. Dictionary audio is retained with its original attribution in the archive and excluded from learner playback.

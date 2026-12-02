@@ -3,15 +3,16 @@ import assert from 'node:assert/strict';
 import{QUESTION_BANK as B}from'./dist/question-bank.mjs';
 import{CHARACTERS}from'./dist/content.mjs';
 import{slidesFor}from'./dist/journey.mjs';
-const names=['document','window','location','localStorage','addEventListener','scrollTo','fetch'];
+const names=['document','window','location','localStorage','addEventListener','scrollTo','fetch','setTimeout'];
 const original=Object.fromEntries(names.map(k=>[k,globalThis[k]]));
 try{
  const els=new Map(),listeners={};let saved=null,hash='#/';
- const el=id=>{if(!els.has(id))els.set(id,{innerHTML:'',dataset:{},value:'1',width:1,height:1,focus(){},addEventListener(){},getContext(){return{lineWidth:0,lineCap:'',strokeStyle:'',beginPath(){},moveTo(){},lineTo(){},stroke(){}};},getBoundingClientRect(){return{left:0,top:0,width:1,height:1};},setPointerCapture(){},classList:{add(){},remove(){}}});return els.get(id);};
+ const el=id=>{if(!els.has(id))els.set(id,{innerHTML:'',dataset:{},value:'1',width:1,height:1,focus(){},click(){},addEventListener(){},getContext(){return{lineWidth:0,lineCap:'',strokeStyle:'',beginPath(){},moveTo(){},lineTo(){},stroke(){}};},getBoundingClientRect(){return{left:0,top:0,width:1,height:1};},setPointerCapture(){},classList:{add(){},remove(){}}});return els.get(id);};
  globalThis.document={documentElement:{dataset:{}},body:{dataset:{}},querySelector:el,querySelectorAll:()=>[],addEventListener:(n,f)=>listeners['doc:'+n]=f};
  globalThis.window=globalThis;globalThis.scrollTo=()=>{};globalThis.addEventListener=(n,f)=>listeners[n]=f;
  globalThis.location={get hash(){return hash;},set hash(v){hash=v.startsWith('#')?v:'#'+v;}};
  globalThis.localStorage={getItem:()=>null,setItem:(_,v)=>saved=JSON.parse(v)};
+ globalThis.setTimeout=()=>0; // auto-advance is driven by explicit clicks below
  globalThis.fetch=async()=>({ok:true,json:async()=>({entries:{}})});
  await import('./dist/app.mjs');
  const view=()=>el('#app').innerHTML;
@@ -20,7 +21,7 @@ try{
  el('#welcome-name').value='CK';listeners['doc:submit']({target:{id:'welcome-form'},preventDefault(){}});listeners.hashchange();
  assert(view().includes('Take my level check'));
  await click({action:'begin-diagnostic'});assert(view().includes('1 / 20'));
- for(const q of B.startingCheck){if(q.listening)await click({action:'preview-listening'});await click({answer:q.correct[0]});assert(view().includes('Next question')||view().includes('See draft result'));await click({action:'next-question'});}
+ for(const q of B.startingCheck){if(q.listening)await click({action:'preview-listening'});await click({answer:q.correct[0]});assert(view().includes('Moving to the next question'));await click({action:'next-question'});}
  assert(view().includes('Your suggested starting points'));assert.equal(saved.startingChecks.length,1);assert.equal(saved.attempts.length,0);
  el('#result-start').value='1*';await click({action:'accept-start'});assert(view().includes('A path made for you'));
  navigate('profile');assert(view().includes('Retake level check'));assert.equal(saved.start,'1*');
@@ -34,6 +35,6 @@ try{
  }
  assert(view().includes('Worksheet preview complete'));assert.equal(saved.teamAttempts.length,5);assert.equal(saved.teamHistory.length,1);assert.equal(saved.attempts.length,0);assert.equal(saved.quizHistory.length,0);assert.equal(saved.stagePasses.length,0);
  navigate('progress');assert(view().includes('0 practice answers'));assert(view().includes('5 responses'));
- navigate('lesson/le');assert(view().includes('Let’s explore 樂.'));assert(view().includes('lè'));assert(view().includes('yuè'));assert(!view().includes('Notice the sound of 好'));assert(slidesFor(CHARACTERS.find(c=>c.id==='le')).some(s=>s.kind==='sort'));
- console.log('Controller flow passed: nickname → how-to → full 20-item check → suggested start → retake entry → five mixed-format draft items → separate history and unchanged learning metrics.');
+ navigate('lesson/le');assert(view().includes('Which sound would you like to learn first?'));assert(view().includes('lè'));assert(view().includes('yuè'));assert(!view().includes('Notice the sound of 好'));assert(slidesFor(CHARACTERS.find(c=>c.id==='le')).some(s=>s.kind==='sort'));
+ console.log('Controller flow passed: nickname → how-to → full 20-item check → suggested start → retake entry → five mixed-format draft items → reading picker → separate history and unchanged learning metrics.');
 }finally{for(const[k,v]of Object.entries(original)){if(v===undefined)delete globalThis[k];else globalThis[k]=v;}}
