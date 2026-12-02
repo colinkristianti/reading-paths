@@ -23,7 +23,7 @@ try{
  await click({action:'begin-diagnostic'});assert(view().includes('1 / 20'));
  for(const q of B.startingCheck){if(q.listening)await click({action:'preview-listening'});await click({answer:q.correct[0]});assert(view().includes('Moving to the next question'));await click({action:'next-question'});}
  assert(view().includes('Your suggested starting points'));assert.equal(saved.startingChecks.length,1);assert.equal(saved.attempts.length,0);
- el('#result-start').value='1*';await click({action:'accept-start'});assert(view().includes('A path made for you'));
+ el('#result-start').value='1*';await click({action:'accept-start'});assert(view().includes('A path made for you'));assert(view().includes('topic-icon'));for(const t of ['about-me','everyday-life','people-work','community','nature-places','culture-arts','around-world']){await click({topic:t});assert(hash==='#/topic/'+t,'topic opens: '+t);assert(view().includes('Back to your path')||view().includes('#/topic/'+t+'/'),'topic page renders: '+t);navigate('path');}
  navigate('profile');assert(view().includes('Retake level check'));assert.equal(saved.start,'1*');
  navigate('team');assert(view().includes('64 source character sets'));
  const group=B.fullBank.find(g=>g.character==='好');await click({teamGroup:group.id});
