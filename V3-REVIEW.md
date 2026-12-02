@@ -1,6 +1,6 @@
 # Reading Paths v3｜組員試用與更新說明
 
-日期：2026-11-05。這是已完成程式檢查的本機更新包，**尚未發佈到 GitHub Pages**。目前公開網址仍是 v2：
+日期：2026-11-05；發布狀態於 2026-11-13 核對。v3 已發佈至 GitHub Pages（main `82bf3800e9b3bedf09491fd95eeb15d226f20eac`；Actions run `41988042209` 成功）。公開網址：
 https://colinkristianti.github.io/reading-paths/
 
 ## 這次可以試什麼

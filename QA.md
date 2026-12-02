@@ -10,7 +10,7 @@ Chrome 公開頁面實際確認新版首頁「A little learning. One clear next 
 
 # 手機版 v2 驗證紀錄 · 2026-11-05
 
-新版目前只有本機來源與單檔預覽，尚未部署。完整狀態見 RELEASE-STATUS.md。
+v3 已於 2026-11-05 部署至 GitHub Pages；main commit 82bf3800e9b3bedf09491fd95eeb15d226f20eac，Actions run 41988042209 成功。完整狀態見 RELEASE-STATUS.md。
 
 本機 `node tests.mjs` 通過：既有五題、階段、錯題、備份測試，加上逐字音／逐詞／逐句卡片順序、續學索引、探索與解鎖、舊版學習紀錄相容、統計分母與重考、嚴格臺灣語音選擇、錄音優先、不猜孤立破音字、播放取消競態。app、engine、audio、音檔準備與預覽建置腳本的語法檢查通過。
 
