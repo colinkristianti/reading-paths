@@ -22,7 +22,7 @@ jobs:
           node-version: '22'
       - name: Check learning logic
         run: node tests.mjs
-      - name: Prepare original Taiwan Mandarin recordings
+      - name: Validate optional clean recordings
         run: node prepare-audio.mjs
       - uses: actions/upload-artifact@v4
         with:
@@ -30,6 +30,7 @@ jobs:
           path: |
             dist/audio/
             dist/audio-manifest.json
+            dist/clean-audio-manifest.json
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/main'
         with:

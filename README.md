@@ -2,7 +2,7 @@
 
 A mobile-first Traditional Chinese heteronym learning prototype for adult learners whose first language is English. Built as static ES modules for GitHub Pages. No paid API, backend account or build dependency is required.
 
-v3 is a local update; the public website is still v2. See [V3-REVIEW.md](V3-REVIEW.md) for scope, limits and upload instructions, and [AUDIO-SETUP.md](AUDIO-SETUP.md) for free device speech and future recording preparation.
+v3 was published to GitHub Pages on 2026-11-05 (main commit 82bf3800e9b3bedf09491fd95eeb15d226f20eac; Actions run 41988042209 succeeded). See [V3-REVIEW.md](V3-REVIEW.md) for scope and limits, [QA.md](QA.md) for verification status, and [AUDIO-SETUP.md](AUDIO-SETUP.md) for free device speech and future recording preparation.
 
 - Learn → character, word, sentence cards; guided unlocks and Free explore.
 - Review → missed learning connections, with a separate draft-bank review entry.
