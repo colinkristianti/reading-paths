@@ -52,3 +52,37 @@
 .topic-around-world{--topic-a:#d2e7f5;--topic-b:#d6efe4;--topic-accent:#9cc6ed}
 .topic-journey .journey-caption{gap:.2rem}.topic-journey .journey-caption small{font-size:.7rem}.topic-journey .topic-count{color:#3f7d65;font-weight:600}
 @media(max-width:560px){.topic-name{font-size:.7rem}.topic-journey .journey-caption small{font-size:.66rem}}
+
+/* Guided word learning: word chips, flip card, example sentences (2026-12-03) */
+.word-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin:1.2rem auto .4rem;max-width:26rem}
+.word-chip{padding:.55rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--card);font-family:'Noto Serif TC',serif;font-size:1.35rem;color:var(--ink);animation:card-in .45s both}
+.word-chip:nth-child(2){animation-delay:.08s}.word-chip:nth-child(3){animation-delay:.16s}.word-chip:nth-child(4){animation-delay:.24s}
+.word-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;width:100%;max-width:22rem;min-height:15rem;margin:1rem auto .6rem;padding:1.6rem 1.2rem;border:1px solid #cfdcc8;border-radius:28px;background:linear-gradient(160deg,#fffef9,#eef5e6);box-shadow:0 14px 30px #274c3914;font:inherit;color:var(--ink);cursor:pointer;transition:transform .35s,box-shadow .35s}
+.word-card:not([disabled]):hover{transform:translateY(-3px) rotate(-.6deg);box-shadow:0 18px 34px #274c3922}
+.word-card:focus-visible{outline:3px solid #2f6b57;outline-offset:4px}
+.word-card[disabled]{cursor:default;opacity:1}
+.word-card-front{display:flex;flex-direction:column;align-items:center;gap:.7rem}
+.word-card-front b{font-family:'Noto Serif TC',serif;font-size:calc(var(--zh)*1.9);font-weight:600;line-height:1.2}
+.word-card-front small{font-size:.82rem;color:var(--muted)}
+.word-card.flipped{animation:card-flip .5s ease-out}
+@keyframes card-flip{0%{transform:rotateY(80deg);opacity:.4}100%{transform:none;opacity:1}}
+.word-card-back{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding-top:.9rem;border-top:1px dashed #c9d7c0;width:80%}
+.word-card-back .phonetics{font-size:1.15rem}
+.word-card-meaning{font-size:1.05rem;font-weight:600;color:var(--green)}
+.word-card-listen{display:flex;flex-direction:column;align-items:center;animation:card-in .35s both}
+.example-card{position:relative;margin:1.1rem auto .4rem;padding:1.4rem 1.1rem 1.1rem;border:1px solid var(--line);border-radius:22px;background:var(--card);text-align:left;max-width:30rem}
+.example-label{position:absolute;top:-.75rem;left:1rem;padding:.2rem .7rem;border-radius:999px;background:var(--green);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.02em}
+.example-line+.example-line{margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.example-zh{margin:0;font-family:'Noto Serif TC',serif;font-size:1.35rem;line-height:1.7;color:var(--ink)}
+.example-zh mark{padding:0 .12em;border-radius:6px;background:#fbe2c2;color:inherit}
+.example-phon{margin:.25rem 0 0;font-size:.9rem;line-height:1.6}
+.example-en{margin:.45rem 0 0;font-size:.95rem;line-height:1.55;color:#3d5a50;animation:card-in .3s both}
+.example-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.example-actions .btn{min-height:48px;padding:0 1.1rem;border-radius:30px;font-size:.82rem}
+.writing-reveal{font-size:1rem}
+.writing-reveal summary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.2rem;border:1px solid #bdcbb4;border-radius:999px;background:var(--soft);color:var(--green);font-size:1rem;font-weight:600;list-style:none}
+.writing-reveal summary::-webkit-details-marker{display:none}
+.writing-reveal[open] summary{background:transparent}
+.suggested-tag{display:block;margin-bottom:.15rem;color:#b5533a;font-weight:700}
+@media(prefers-reduced-motion:reduce){.word-card.flipped,.word-chip,.word-card-listen,.example-en{animation:none!important}}
+.example-actions .listen{margin:0}

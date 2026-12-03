@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import{fresh,unlocked,record,finish,recommend,restore,metrics}from'./dist/engine.mjs';
 import{CHARACTERS,QUESTIONS,DIAGNOSTIC}from'./dist/content.mjs';
-import{slidesFor,followingCharacter,resumeIndex}from'./dist/journey.mjs';
+import{slidesFor,followingCharacter,resumeIndex,practiceWords}from'./dist/journey.mjs';
+import{CATALOG_CHARACTERS}from'./dist/catalog.mjs';
 import{taiwanVoice,createPlayer,isDictionaryNarration}from'./dist/audio.mjs';
 let s=fresh();assert(unlocked(s,'1'));assert(!unlocked(s,'1*'));
 assert.equal(CHARACTERS.find(c=>c.id==='kan').readings.length,2);assert.equal(CHARACTERS.find(c=>c.id==='kan').readings[1].words.length,0);
@@ -19,13 +20,25 @@ assert.equal(recommend(5,6),'2');assert.equal(recommend(3,6),'1*');assert.equal(
 console.log('Learning flow checks passed: scope, five-question checks, review scheduling, shared progress, pass thresholds, unlocks, backup, and sample starting suggestions.');
 
 // Learning cards follow the guided, reading-by-reading journey; every word and sentence slot is reachable.
-for(const c of CHARACTERS){const slides=slidesFor(c),reachableWords=c.readings.reduce((v,r)=>v+Math.min(2,r.words.filter(w=>w.text.length>1).length),0),reviewed=c.readings.reduce((v,r)=>v+r.sentences.filter(s=>(s.status??s.source?.status)==='approved').length,0);assert(slides.length<=20);assert.equal(slides.filter(s=>s.kind==='word').length,reachableWords);assert.equal(slides.filter(s=>s.kind==='sentence').length,reviewed);assert(!slides.some(s=>s.kind==='sentence-pending'));assert.equal(new Set(slides.map(s=>s.id)).size,slides.length);assert.equal(resumeIndex(c,{characterId:c.id,readingId:null,index:9999}),slides.length);}
+for(const c of CHARACTERS){const slides=slidesFor(c),reachableWords=c.readings.reduce((v,r)=>v+Math.min(2,r.words.filter(w=>w.text.length>1).length),0),reviewed=c.readings.reduce((v,r)=>v+r.sentences.filter(s=>(s.status??s.source?.status)==='approved').length,0);assert(slides.length<=30);assert.equal(slides.filter(s=>s.kind==='word').length,reachableWords);assert.equal(slides.filter(s=>s.kind==='word-card').length,reachableWords);assert(!slides.some(s=>s.kind==='vocab-preview'));assert.equal(slides.filter(s=>s.kind==='sentence').length,reviewed);assert(!slides.some(s=>s.kind==='sentence-pending'));assert.equal(new Set(slides.map(s=>s.id)).size,slides.length);assert.equal(resumeIndex(c,{characterId:c.id,readingId:null,index:9999}),slides.length);}
 const haoSlides=slidesFor(CHARACTERS.find(c=>c.id==='hao'));
-assert.equal(haoSlides.length,18);assert.deepEqual(haoSlides.filter(s=>s.kind==='listen').map(s=>s.readingIndex),[0,1]);
-for(const kind of ['meaning','speak','write','vocab-preview','audio-choice'])assert.equal(haoSlides.filter(s=>s.kind===kind).length,2);
+const haoWords=CHARACTERS.find(c=>c.id==='hao').readings.map(r=>Math.min(2,r.words.filter(w=>w.text.length>1).length));assert.equal(haoSlides.length,1+haoWords.reduce((n,w)=>n+5+(w?1:0)+2*w,0)+1);assert.deepEqual(haoSlides.filter(s=>s.kind==='listen').map(s=>s.readingIndex),[0,1]);
+for(const kind of ['meaning','speak','write','words-intro','audio-choice'])assert.equal(haoSlides.filter(s=>s.kind===kind).length,2);
 assert.equal(haoSlides.at(-1).kind,'sort');assert.equal(haoSlides.at(-1).id,'hao:mixed-review');
 const leSlides=slidesFor(CHARACTERS.find(c=>c.id==='le'));
 assert(leSlides.find(s=>s.kind==='intro'));assert.equal(leSlides.filter(s=>s.kind==='sort').length,1);assert.equal(leSlides.find(s=>s.kind==='sort').pairs.length,4);
+// One chosen reading: up to four words, each taught card → example sentence(s) → meaning check.
+const levelRank=l=>['1','1*','2','2*','3','3*','4','4*','5','6','7'].indexOf(l);
+let guidedReadings=0,guidedExamples=0;
+for(const c of CATALOG_CHARACTERS)for(const r of c.readings){
+ const words=r.words.filter(w=>w.text.length>1),slides=slidesFor(c,r.id,{wordLevel:'1*'}),picked=practiceWords(r,{wordLevel:'1*',limit:4});
+ assert.equal(slides.filter(s=>s.kind==='word-card').length,Math.min(4,words.length));
+ assert.deepEqual(slides.filter(s=>s.kind==='word-card').map(s=>s.word.text),picked.map(w=>w.text));
+ // Words at or below the learner's vocabulary level come first.
+ const easy=words.filter(w=>levelRank(w.level)<=levelRank('1*')).length;assert(picked.slice(0,Math.min(easy,4)).every(w=>levelRank(w.level)<=levelRank('1*')));
+ for(const[i,s]of slides.entries()){if(s.kind!=='word-card')continue;let j=i+1;while(slides[j]?.kind==='word-sentence'){assert.equal(slides[j].word,s.word);for(const line of slides[j].example.lines)assert(line.zh&&line.pinyin&&line.zhuyin&&line.en,'annotated example: '+line.zh);guidedExamples++;j++;}assert.equal(slides[j].kind,'word');assert.equal(slides[j].word,s.word);}
+ assert.equal(new Set(slides.map(s=>s.id)).size,slides.length);if(words.length)guidedReadings++;}
+assert(guidedReadings>=60);assert(guidedExamples>=150);
 assert.equal(followingCharacter(CHARACTERS,'hao',fresh(),'guided',unlocked).id,'kan');
 assert.equal(followingCharacter(CHARACTERS,'kan',fresh(),'guided',unlocked),null);
 assert.equal(followingCharacter(CHARACTERS,'kan',fresh(),'explore',unlocked).id,'le');

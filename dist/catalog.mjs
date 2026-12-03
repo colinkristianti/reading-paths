@@ -1,5 +1,6 @@
 import { CHARACTERS as DEMO_CHARACTERS } from './content.mjs';
 import { TEAM_CONTENT } from './team-content-catalog.mjs';
+import { SENTENCE_NOTES } from './sentence-annotations.mjs';
 
 export const THEMES = [
   { id: 'about-me', label: 'About Me', description: 'Personal details and feelings' },
@@ -17,6 +18,32 @@ export const levelId = level => String(level || '').replace(/^第/, '').replace(
 
 const demoByChar = new Map(DEMO_CHARACTERS.map(character => [character.char, character]));
 const numberLevel = level => levelId(level);
+// Some source readings put the tone mark on the wrong vowel of "ou" (e.g. toú). Standard pinyin marks the o.
+const OU_FIX = { 'ū': 'ō', 'ú': 'ó', 'ǔ': 'ǒ', 'ù': 'ò' };
+const fixToneMark = pinyin => String(pinyin || '').replace(/o([ūúǔù])/g, (_, mark) => OU_FIX[mark] + 'u');
+// TBCL example sentences: one field may hold several sentences or a short A/B dialogue.
+// Each example keeps the official Chinese; pinyin, zhuyin and English come from sentence-annotations (draft, needs review).
+// Source cells sometimes separate sentences with ";"; split on those too and drop empty fragments.
+const splitLines = text => String(text || '').split(/[;；]/).flatMap(part => part.match(/[^。！？!?]+[。！？!?]*[」』]?/g) || []).map(line => line.trim()).filter(line => /\p{Script=Han}/u.test(line));
+const isDialogueLine = line => /^[A-ZＡ-Ｚ甲乙][：:]/.test(line);
+export const buildExamples = (sentence, target) => {
+  const examples = [];
+  for (const line of splitLines(sentence)) {
+    const note = SENTENCE_NOTES[line] || {};
+    const entry = { zh: line, pinyin: note.pinyin || '', zhuyin: note.zhuyin || '', en: note.en || '' };
+    const last = examples[examples.length - 1];
+    if (isDialogueLine(line) && last?.dialogue) last.lines.push(entry);
+    else examples.push({ dialogue: isDialogueLine(line), lines: [entry] });
+  }
+  return examples.map((example, index) => ({
+    ...example,
+    id: `${target}:ex${index + 1}`,
+    target,
+    source: 'TBCL 基礎詞彙表',
+    status: 'approved',
+    annotationStatus: example.lines.every(line => line.pinyin && line.en) ? 'AI draft · needs review' : 'Annotation pending'
+  }));
+};
 const makeWord = word => ({
   text: word.text,
   pinyin: word.pinyin || '',
@@ -25,7 +52,8 @@ const makeWord = word => ({
   gloss: word.gloss || word.meaning || 'Meaning under review',
   source: { type: 'tbcl-wordlist', row: word.sourceRow || null },
   editorialStatus: word.contentStatus || 'Draft · team review',
-  notes: word.notes || ''
+  notes: word.notes || '',
+  examples: buildExamples(word.sentence, word.text)
 });
 
 export const CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
@@ -34,11 +62,15 @@ export const CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
     const demoReading = demo?.readings.find(reading => reading.pinyin === sourceReading.pinyin);
     const words = sourceReading.words.map(makeWord);
     const mergedWords = [...(demoReading?.words || [])];
-    for (const word of words) if (!mergedWords.some(existing => existing.text === word.text)) mergedWords.push(word);
+    for (const word of words) {
+      const existing = mergedWords.find(item => item.text === word.text);
+      if (!existing) mergedWords.push(word);
+      else if (!existing.examples?.length && word.examples.length) mergedWords[mergedWords.indexOf(existing)] = { ...existing, examples: word.examples };
+    }
     return {
       ...(demoReading || {}),
       id: demoReading?.id || `${demo?.id || `candidate-${item.char.codePointAt(0).toString(16)}`}-r${sourceReading.order}`,
-      pinyin: sourceReading.pinyin || demoReading?.pinyin || '',
+      pinyin: fixToneMark(sourceReading.pinyin) || demoReading?.pinyin || '',
       zhuyin: sourceReading.zhuyin || demoReading?.zhuyin || '',
       meaning: demoReading?.meaning || mergedWords.find(word => word.gloss && word.gloss !== 'Meaning under review')?.gloss || 'Meaning under review',
       words: mergedWords,

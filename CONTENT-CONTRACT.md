@@ -36,3 +36,11 @@
 `question-bank.mjs` preserves 320 original items, 15 worksheet revisions and 20 starting-check items. These records are team drafts, not a reviewed course inventory. Each retains source URL/row, original wording/key, fingerprint and known flags. Missing keys and the known 多 duó items are unscored; no version borrows keys from another version. Draft activity uses `teamAttempts`, `teamHistory`, and `startingChecks`, never normal `attempts`, `lessons` or `stagePasses`.
 
 Source authored practice sentences are never labelled COCT quotations. Listening tasks require the prompt to start or an explicit unscored written preview. Isolated-sound tasks with no exact recording stay pending. Browser speech is an unvalidated device preview. Optional approved clips use `clean-audio-manifest.json`; the original MOE dictionary narration is excluded at playback.
+
+## TBCL 例句在平台上的呈現（2026-12-03 決定）
+
+- 《臺灣華語文能力基準基礎詞彙表》的官方例句視為可直接上線（使用者決定 (a)），整段顯示；COCT 語料句仍須先核准才顯示。
+- 一個詞的例句欄若含多句，依句號／問號／驚嘆號與「;」拆開，各自標示 Sentence 1、Sentence 2…；連續的 A／B 對話合成同一則例句並標示 dialogue。
+- 每句附拼音、注音與英文翻譯。來源：`content/sentence-annotations.json`（以中文句子為鍵，欄位 `pinyin`、`en`、`status`），由 `node build-sentence-annotations.mjs` 產生 `dist/sentence-annotations.mjs`，注音由拼音自動轉換。
+- 拼音採原調、臺灣讀音、詞內連寫；其中出現在 TBCL 詞彙表的詞，聲調一律對齊 TBCL 詞表寫法（例如 一起 yìqǐ、不但 búdàn）。拼音與英文為 AI 草稿，狀態 `AI draft · needs review`，平台上註明「drafts under review」，需團隊校對後改為已核對。
+- 內容表新增或修改例句後，需同步補 `content/sentence-annotations.json` 對應句子並重新執行上述指令；缺少標注的句子仍會顯示中文，但沒有拼音與翻譯。
