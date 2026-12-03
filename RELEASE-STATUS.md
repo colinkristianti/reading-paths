@@ -35,9 +35,9 @@ Repository: https://github.com/colinkristianti/reading-paths
 - The instruction page uses a short visual flow. Starting-check responses remain neutral and advance automatically.
 - Syntax checks passed for the modified JavaScript modules. Phone/browser visual QA and team editorial review are still needed before any student release.
 
-## Content follows TBCL 2026 + review Sheet — branch `fix-topics-and-placement`, 2026-12-03
+## Content follows TBCL 2026 + review Sheet — published 2026-12-03
 
-- Not on `main` yet. Merging to `main` deploys GitHub Pages.
+- Merged to `main` as commit `48bdd13`. Actions run `47052900815` passed and deployed. The live files were checked against `dist/`.
 - The review Sheet 「一字多音平台｜學習內容資料庫」 has been restructured. Tabs: 總覽, 字與讀音, 生詞, 例句, 分級測驗, 平台介面文案, 主題參考架構. The old tabs were removed after checking that they held no team notes.
 - Platform content now comes from the Sheet tabs. Copy them into `content/sheet/*.json` and run `node apply-sheet.mjs && node build-sentence-annotations.mjs`.
 - Word pinyin, zhuyin and levels follow the TBCL 華語文詞表 2026 revision (CC BY 4.0). The platform shows the actual pronunciation, including 不/一 sandhi. The original tone is kept in the Sheet.
