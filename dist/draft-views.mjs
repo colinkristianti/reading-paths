@@ -1,10 +1,23 @@
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const multiline=s=>esc(s).replaceAll('\n','<br>');
 export const categoryLabel=s=>s.includes('配對')?'Match the connections':s.includes('聽音')?'Listen and choose':s.includes('情境')?'Complete the conversation':s.includes('填空')?'Choose what fits':s.includes('翻譯')?'Connect the meaning':s.includes('認字')?'Read and choose':'Choose the reading';
+// Starting check: an English instruction, then only the Chinese the learner must judge (target character marked).
+const mark=text=>multiline(text).replace(/「([^「」]+)」/g,'<mark>$1</mark>');
+export function startingPrompt(q){
+ const word=/^(.+)的「(.)」怎麼念？$/.exec(q.prompt);
+ if(word)return{instruction:'How is the highlighted character read in this word?',chinese:esc(word[1]).replace(esc(word[2]),`<mark>${esc(word[2])}</mark>`)};
+ if(q.category.includes('句中'))return{instruction:'How is the highlighted character read in this sentence?',chinese:mark(q.prompt)};
+ if(q.category.includes('認字'))return{instruction:'Which sentence matches this Pinyin?',chinese:esc(q.prompt),pinyin:true};
+ // Drop a leading "填空｜「X」" label: it would give the answer away.
+ if(q.category.includes('填空'))return{instruction:'Choose the word that fits the blank.',chinese:multiline(q.prompt.replace(/^填空｜「[^」]*」\s*/,''))};
+ if(q.listening)return{instruction:'Listen and choose the word you hear.',chinese:''};
+ return{instruction:'',chinese:multiline(q.prompt)};
+}
 export function draftQuestionMarkup(q,t,{play,icon}){
  const outcome=t.outcomes[t.index],answerVisible=t.answered,canAnswer=!q.listening||t.heard||t.previewed,isStarting=q.bank==='starting';
  const sourceKey=q.kind==='matching'?q.pairs.map(p=>`${p.label} → ${p.answer}`).join('\n'):q.correct.map(id=>q.options.find(o=>o.id===id)?.label).join(' / ')||'No answer marked in the source.';
- let body=`${isStarting?'':`<span class="status-chip">Team draft · Worksheet preview</span>`}<p class="eyebrow draft-category">${categoryLabel(q.category)}</p><h1 class="draft-prompt" lang="zh-Hant">${multiline(q.prompt)}</h1>`;
+ const sp=isStarting?startingPrompt(q):null;
+ let body=isStarting?`<p class="eyebrow draft-category">${categoryLabel(q.category)}</p><h1 class="draft-instruction">${esc(sp.instruction)}</h1>${sp.chinese?`<p class="draft-prompt${sp.pinyin?' phonetics':''}" ${sp.pinyin?'':'lang="zh-Hant"'}>${sp.chinese}</p>`:''}`:`<span class="status-chip">Team draft · Worksheet preview</span><p class="eyebrow draft-category">${categoryLabel(q.category)}</p><h1 class="draft-prompt" lang="zh-Hant">${multiline(q.prompt)}</h1>`;
  if(q.listening){body+=`<div class="listening-card">${q.audioText?play({key:`assessment:${q.id}`,text:q.audioText,kind:'assessment'},'the listening prompt'):isStarting?'<p class="fine-print">Let’s try this one with the written prompt.</p>':'<span class="status-chip">Exact recording pending</span>'}<p id="listening-hint" class="fine-print">${t.heard?'Audio started. Choose what you heard.':t.previewed?(isStarting?'Text prompt is ready.':'Written cue preview · this item will not be scored.'):q.audioText?'Play the prompt before choosing. A Taiwan Mandarin device voice is required.':(isStarting?'Audio is not available here. You can continue with the written prompt.':'A written cue is available for team review.')}</p>${!t.answered&&!t.previewed?`<button class="text-btn" data-action="preview-listening">${isStarting?'Continue with text':'Preview written cue · unscored'}</button>`:''}${t.previewed||t.answered?`<p class="source-cue">Source cue: <b>${esc(q.audioHint||'Not supplied')}</b></p>`:''}</div>`;}
  if(!q.scoreAllowed&&!isStarting)body+='<p class="draft-notice">This item needs content review. Your response will not be scored.</p>';
  if(q.kind==='matching'){

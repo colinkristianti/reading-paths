@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import{QUESTION_BANK as B}from'./dist/question-bank.mjs';
 import{CHARACTERS}from'./dist/content.mjs';
 import{slidesFor}from'./dist/journey.mjs';
+import{CATALOG_CHARACTERS as C}from'./dist/catalog.mjs';
 const names=['document','window','location','localStorage','addEventListener','scrollTo','fetch','setTimeout'];
 const original=Object.fromEntries(names.map(k=>[k,globalThis[k]]));
 try{
@@ -23,7 +24,7 @@ try{
  await click({action:'begin-diagnostic'});assert(view().includes('1 / 20'));
  for(const q of B.startingCheck){if(q.listening)await click({action:'preview-listening'});await click({answer:q.correct[0]});assert(view().includes('Moving to the next question'));await click({action:'next-question'});}
  assert(view().includes('Your suggested starting points'));assert.equal((view().match(/TBCL 2</g)||[]).length,2,'both suggestions use the scored answers, even when listening items were previewed');assert.equal(saved.startingChecks.length,1);assert.equal(saved.attempts.length,0);
- el('#result-start').value='1*';await click({action:'accept-start'});assert(view().includes('A path made for you'));assert(view().includes('topic-icon'));for(const t of ['about-me','everyday-life','people-work','community','nature-places','culture-arts','around-world']){await click({topic:t});assert(hash==='#/topic/'+t,'topic opens: '+t);assert(view().includes('Back to your path')||view().includes('#/topic/'+t+'/'),'topic page renders: '+t);navigate('path');}
+ el('#result-start').value='1*';await click({action:'accept-start'});assert(view().includes('A path made for you'));assert(view().includes('topic-icon'));for(const t of ['about-me','everyday-life','people-work','community','nature-places','culture-arts','around-world']){await click({topic:t});assert(hash==='#/topic/'+t,'topic opens: '+t);assert(view().includes('Characters are grouped from easiest to hardest')&&view().includes('data-character='),'topic page lists characters by level: '+t);assert(!view().includes('#/topic/'+t+'/'),'no separate level step: '+t);navigate('path');}
  navigate('profile');assert(view().includes('Retake level check'));assert.equal(saved.start,'1*');
  navigate('team');assert(view().includes('64 source character sets'));
  const group=B.fullBank.find(g=>g.character==='好');await click({teamGroup:group.id});
@@ -36,5 +37,10 @@ try{
  assert(view().includes('Worksheet preview complete'));assert.equal(saved.teamAttempts.length,5);assert.equal(saved.teamHistory.length,1);assert.equal(saved.attempts.length,0);assert.equal(saved.quizHistory.length,0);assert.equal(saved.stagePasses.length,0);
  navigate('progress');assert(view().includes('0 practice answers'));assert(view().includes('5 responses'));
  navigate('lesson/le');assert(view().includes('Which sound would you like to learn first?'));assert(view().includes('lè'));assert(view().includes('yuè'));assert(!view().includes('Notice the sound of 好'));assert(slidesFor(CHARACTERS.find(c=>c.id==='le')).some(s=>s.kind==='sort'));
+ // After every sound: match words to sounds across the character, then a five-question character check.
+ const leC=C.find(c=>c.char==='樂');await click({action:'start-review',id:leC.id});assert(view().includes('Match each word to the sound'),'review opens with the matching task');
+ for(const[word,readingId]of slidesFor(leC,'review')[0].pairs){await click({matchWord:word});await click({matchReading:readingId});}
+ await click({action:'next-card'});assert(view().includes('You matched every'),'review end screen');assert(view().includes('5-question check'));
+ await click({action:'lesson-quiz',id:leC.id});assert(view().includes('1 / 5'),'five-question character check starts');
  console.log('Controller flow passed: nickname → how-to → full 20-item check → suggested start → retake entry → five mixed-format draft items → reading picker → separate history and unchanged learning metrics.');
 }finally{for(const[k,v]of Object.entries(original)){if(v===undefined)delete globalThis[k];else globalThis[k]=v;}}

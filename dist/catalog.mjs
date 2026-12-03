@@ -56,7 +56,14 @@ const makeWord = word => ({
   examples: buildExamples(word.sentence, word.text)
 });
 
-export const CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
+// Which readings the platform teaches: the team's decision in the review Sheet, else the system suggestion.
+// Only 核心教學 readings are taught, and a character appears only when at least two of its readings are taught
+// (with one reading left it is not a heteronym for the learner).
+export const readingDecision = reading => reading.teamDecision || reading.systemSuggestion || '';
+export const isTaught = reading => readingDecision(reading) === '核心教學';
+const levelRank = level => { const i = LEVEL_ORDER.indexOf(`第${levelId(level)}級`); return i < 0 ? LEVEL_ORDER.length : i; };
+
+export const ALL_CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
   const demo = demoByChar.get(item.char);
   const readings = item.readings.map(sourceReading => {
     const demoReading = demo?.readings.find(reading => reading.pinyin === sourceReading.pinyin);
@@ -83,7 +90,10 @@ export const CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
       editorialStatus: sourceReading.teamDecision || sourceReading.teachingDecision || sourceReading.dictionaryStatus || 'Draft · team review',
       officialExamples: sourceReading.officialExamples || '',
       dictionaryPage: sourceReading.dictionaryPage || '',
-      wordMatchStatus: sourceReading.words.length ? 'matched' : 'pending'
+      wordMatchStatus: sourceReading.words.length ? 'matched' : 'pending',
+      decision: readingDecision(sourceReading),
+      // A reading's level is the level of its easiest TBCL word, so learners meet the easier sound first.
+      level: mergedWords.length ? levelId(LEVEL_ORDER[Math.min(...mergedWords.map(word => levelRank(word.level)))] || '') : ''
     };
   });
   return {
@@ -101,5 +111,9 @@ export const CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
     dictionaryPage: item.dictionaryPage || ''
   };
 });
+
+export const CATALOG_CHARACTERS = ALL_CATALOG_CHARACTERS
+  .map(character => ({ ...character, readings: character.readings.filter(reading => reading.decision === '核心教學').sort((a, b) => levelRank(a.level) - levelRank(b.level)) }))
+  .filter(character => character.readings.length >= 2);
 
 export const CANDIDATE_COUNTS = TEAM_CONTENT.counts;
