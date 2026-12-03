@@ -61,7 +61,11 @@ export const CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
   const readings = item.readings.map(sourceReading => {
     const demoReading = demo?.readings.find(reading => reading.pinyin === sourceReading.pinyin);
     const words = sourceReading.words.map(makeWord);
-    const mergedWords = [...(demoReading?.words || [])];
+    // The review Sheet can correct hand-written demo words too (see apply-sheet.mjs).
+    const mergedWords = (demoReading?.words || []).map(word => {
+      const override = TEAM_CONTENT.demoWordOverrides?.[`${item.char}|${word.text}`];
+      return override ? { ...word, ...override, ...(override.level ? { level: numberLevel(override.level) } : {}) } : word;
+    });
     for (const word of words) {
       const existing = mergedWords.find(item => item.text === word.text);
       if (!existing) mergedWords.push(word);
@@ -72,11 +76,11 @@ export const CATALOG_CHARACTERS = TEAM_CONTENT.characters.map(item => {
       id: demoReading?.id || `${demo?.id || `candidate-${item.char.codePointAt(0).toString(16)}`}-r${sourceReading.order}`,
       pinyin: fixToneMark(sourceReading.pinyin) || demoReading?.pinyin || '',
       zhuyin: sourceReading.zhuyin || demoReading?.zhuyin || '',
-      meaning: demoReading?.meaning || mergedWords.find(word => word.gloss && word.gloss !== 'Meaning under review')?.gloss || 'Meaning under review',
+      meaning: sourceReading.meaning || demoReading?.meaning || mergedWords.find(word => word.gloss && word.gloss !== 'Meaning under review')?.gloss || 'Meaning under review',
       words: mergedWords,
       sentences: demoReading?.sentences || [],
-      note: mergedWords.length ? sourceReading.teachingDecision : 'No matched TBCL example yet. This reading remains available for team review.',
-      editorialStatus: sourceReading.teachingDecision || sourceReading.dictionaryStatus || 'Draft · team review',
+      note: mergedWords.length ? sourceReading.teamDecision || sourceReading.teachingDecision : 'No matched TBCL example yet. This reading remains available for team review.',
+      editorialStatus: sourceReading.teamDecision || sourceReading.teachingDecision || sourceReading.dictionaryStatus || 'Draft · team review',
       officialExamples: sourceReading.officialExamples || '',
       dictionaryPage: sourceReading.dictionaryPage || '',
       wordMatchStatus: sourceReading.words.length ? 'matched' : 'pending'

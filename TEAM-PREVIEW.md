@@ -28,8 +28,9 @@ The character-level order is 1 → 1* → 2 → 2* → 3 → 3* → 4 → 4* →
 
 ## Refresh after spreadsheet edits
 
-1. Export the latest `字音清單`, `教材明細`, and `主題分類` tabs into `content/team-content-catalog.json`, preserving exact reading matches and editorial status fields.
-2. Run `node build-team-preview.mjs` from this folder.
-3. Share the generated standalone HTML only with the review team.
+1. Copy the latest `字與讀音`, `生詞`, and `例句` tabs into `content/sheet/<tab>.json` (`{ tab, header, rows }`, rows exactly as in the Sheet).
+2. Run `node apply-sheet.mjs && node build-sentence-annotations.mjs && node tests.mjs` from this folder. `apply-sheet.mjs` stops and lists any row it cannot match.
+3. Run `node build-team-preview.mjs` from this folder.
+4. Share the generated standalone HTML only with the review team.
 
 The companion sheet tab **平台介面文案** contains the draft English interface strings and reviewer notes. The specification and classification rationale remain in `../topic-path-audit/`.

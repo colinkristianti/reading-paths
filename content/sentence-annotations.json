@@ -85,7 +85,7 @@
  },
  {
   "zh": "他得到一個可以出國讀書的機會。",
-  "pinyin": "Tā dédào yī gè kěyǐ chūguó dúshū de jīhuì.",
+  "pinyin": "Tā dédào yí gè kěyǐ chūguó dúshū de jīhuì.",
   "en": "He got a chance to go abroad to study.",
   "status": "AI draft · needs review"
  },
@@ -109,7 +109,7 @@
  },
  {
   "zh": "我覺得不太舒服。",
-  "pinyin": "Wǒ juéde bù tài shūfu.",
+  "pinyin": "Wǒ juéde bú tài shūfu.",
   "en": "I don't feel very well.",
   "status": "AI draft · needs review"
  },
@@ -181,7 +181,7 @@
  },
  {
   "zh": "走路的時候，不要低頭看手機。",
-  "pinyin": "Zǒulù de shíhòu, bùyào dītóu kàn shǒujī.",
+  "pinyin": "Zǒulù de shíhòu, búyào dītóu kàn shǒujī.",
   "en": "Don't look down at your phone while walking.",
   "status": "AI draft · needs review"
  },
@@ -217,13 +217,13 @@
  },
  {
   "zh": "外頭很冷，多穿一點！",
-  "pinyin": "Wàitou hěn lěng, duō chuān yīdiǎn!",
+  "pinyin": "Wàitou hěn lěng, duō chuān yìdiǎn!",
   "en": "It's cold outside; put on more clothes!",
   "status": "AI draft · needs review"
  },
  {
   "zh": "我喜歡睡高一點的枕頭。",
-  "pinyin": "Wǒ xǐhuān shuì gāo yīdiǎn de zhěntou.",
+  "pinyin": "Wǒ xǐhuān shuì gāo yìdiǎn de zhěntou.",
   "en": "I like sleeping on a slightly higher pillow.",
   "status": "AI draft · needs review"
  },
@@ -241,7 +241,7 @@
  },
  {
   "zh": "學中文是一件很快樂的事。",
-  "pinyin": "Xué Zhōngwén shì yī jiàn hěn kuàilè de shì.",
+  "pinyin": "Xué Zhōngwén shì yí jiàn hěn kuàilè de shì.",
   "en": "Learning Chinese is a very happy thing.",
   "status": "AI draft · needs review"
  },
@@ -325,7 +325,7 @@
  },
  {
   "zh": "不管下不下雨，我都去運動。",
-  "pinyin": "Bùguǎn xià bù xià yǔ, wǒ dōu qù yùndòng.",
+  "pinyin": "Bùguǎn xià bú xià yǔ, wǒ dōu qù yùndòng.",
   "en": "Whether it rains or not, I go and exercise.",
   "status": "AI draft · needs review"
  },
@@ -403,7 +403,7 @@
  },
  {
   "zh": "有糖的飲料容易讓人變胖，最好不要喝太多",
-  "pinyin": "Yǒu táng de yǐnliào róngyì ràng rén biàn pàng, zuìhǎo bùyào hē tài duō",
+  "pinyin": "Yǒu táng de yǐnliào róngyì ràng rén biàn pàng, zuìhǎo búyào hē tài duō",
   "en": "Sugary drinks can easily make you gain weight, so you'd better not drink too much",
   "status": "AI draft · needs review"
  },
@@ -445,7 +445,7 @@
  },
  {
   "zh": "十點了，他可能不會來了。",
-  "pinyin": "Shí diǎn le, tā kěnéng bù huì lái le.",
+  "pinyin": "Shí diǎn le, tā kěnéng bú huì lái le.",
   "en": "It's ten o'clock; he probably isn't coming.",
   "status": "AI draft · needs review"
  },
@@ -463,13 +463,13 @@
  },
  {
   "zh": "我們明天上午不上課。",
-  "pinyin": "Wǒmen míngtiān shàngwǔ bù shàngkè.",
+  "pinyin": "Wǒmen míngtiān shàngwǔ bú shàngkè.",
   "en": "We don't have class tomorrow morning.",
   "status": "AI draft · needs review"
  },
  {
   "zh": "昨天我買了一件紅色上衣。",
-  "pinyin": "Zuótiān wǒ mǎi le yī jiàn hóngsè shàngyī.",
+  "pinyin": "Zuótiān wǒ mǎi le yí jiàn hóngsè shàngyī.",
   "en": "Yesterday I bought a red top.",
   "status": "AI draft · needs review"
  },
@@ -535,7 +535,7 @@
  },
  {
   "zh": "一杯咖啡加上一塊蛋糕，一共是九十五元。",
-  "pinyin": "Yī bēi kāfēi jiāshàng yī kuài dàngāo, yīgòng shì jiǔshíwǔ yuán.",
+  "pinyin": "Yì bēi kāfēi jiāshàng yí kuài dàngāo, yígòng shì jiǔshíwǔ yuán.",
   "en": "A cup of coffee plus a piece of cake comes to 95 dollars in total.",
   "status": "AI draft · needs review"
  },
@@ -571,7 +571,7 @@
  },
  {
   "zh": "今天晚上要不要一起去吃飯？",
-  "pinyin": "Jīntiān wǎnshàng yào bù yào yìqǐ qù chīfàn?",
+  "pinyin": "Jīntiān wǎnshàng yào bú yào yìqǐ qù chīfàn?",
   "en": "Do you want to go eat together tonight?",
   "status": "AI draft · needs review"
  },
@@ -613,7 +613,7 @@
  },
  {
   "zh": "每個家庭的生活習慣都不太一樣。",
-  "pinyin": "Měi gè jiātíng de shēnghuó xíguàn dōu bù tài yíyàng.",
+  "pinyin": "Měi gè jiātíng de shēnghuó xíguàn dōu bú tài yíyàng.",
   "en": "Every household's daily habits are a bit different.",
   "status": "AI draft · needs review"
  },
@@ -709,7 +709,7 @@
  },
  {
   "zh": "這次有二十個人參加比賽，我是其中一個。",
-  "pinyin": "Zhè cì yǒu èrshí gè rén cānjiā bǐsài, wǒ shì qízhōng yī gè.",
+  "pinyin": "Zhè cì yǒu èrshí gè rén cānjiā bǐsài, wǒ shì qízhōng yí gè.",
   "en": "Twenty people entered the competition this time, and I was one of them.",
   "status": "AI draft · needs review"
  },
@@ -733,7 +733,7 @@
  },
  {
   "zh": "到一個新的國家，心裡會有不安全的感覺。",
-  "pinyin": "Dào yī gè xīn de guójiā, xīnlǐ huì yǒu bù ānquán de gǎnjué.",
+  "pinyin": "Dào yí gè xīn de guójiā, xīnlǐ huì yǒu bù ānquán de gǎnjué.",
   "en": "When you arrive in a new country, you may feel insecure.",
   "status": "AI draft · needs review"
  },
@@ -835,7 +835,7 @@
  },
  {
   "zh": "一個星期有七天。",
-  "pinyin": "Yī gè xīngqí yǒu qī tiān.",
+  "pinyin": "Yí gè xīngqí yǒu qī tiān.",
   "en": "There are seven days in a week.",
   "status": "AI draft · needs review"
  },
@@ -895,7 +895,7 @@
  },
  {
   "zh": "我買了一輛新車。",
-  "pinyin": "Wǒ mǎi le yī liàng xīn chē.",
+  "pinyin": "Wǒ mǎi le yí liàng xīn chē.",
   "en": "I bought a new car.",
   "status": "AI draft · needs review"
  },
@@ -913,7 +913,7 @@
  },
  {
   "zh": "我要在這一站下車。",
-  "pinyin": "Wǒ yào zài zhè yī zhàn xiàchē.",
+  "pinyin": "Wǒ yào zài zhè yí zhàn xiàchē.",
   "en": "I'm getting off at this stop.",
   "status": "AI draft · needs review"
  },
@@ -961,7 +961,7 @@
  },
  {
   "zh": "你說什麼，我聽不見。",
-  "pinyin": "Nǐ shuō shénme, wǒ tīngbùjiàn.",
+  "pinyin": "Nǐ shuō shénme, wǒ tīngbújiàn.",
   "en": "What did you say? I can't hear you.",
   "status": "AI draft · needs review"
  },
@@ -985,7 +985,7 @@
  },
  {
   "zh": "他的生日快到了，我去百貨公司買一個皮包送他。",
-  "pinyin": "Tā de shēngrì kuài dào le, wǒ qù bǎihuògōngsī mǎi yī gè píbāo sòng tā.",
+  "pinyin": "Tā de shēngrì kuài dào le, wǒ qù bǎihuògōngsī mǎi yí gè píbāo sòng tā.",
   "en": "His birthday is coming up, so I went to the department store to buy him a bag as a gift.",
   "status": "AI draft · needs review"
  },
@@ -1003,7 +1003,7 @@
  },
  {
   "zh": "他有一個十歲的兒子。",
-  "pinyin": "Tā yǒu yī gè shí suì de érzi.",
+  "pinyin": "Tā yǒu yí gè shí suì de érzi.",
   "en": "He has a ten-year-old son.",
   "status": "AI draft · needs review"
  },
@@ -1015,7 +1015,7 @@
  },
  {
   "zh": "今天早上，我在公園看見一位奶奶在教他的孫女騎腳踏車。",
-  "pinyin": "Jīntiān zǎoshàng, wǒ zài gōngyuán kànjiàn yī wèi nǎinai zài jiāo tā de sūnnǚ qí jiǎotàchē.",
+  "pinyin": "Jīntiān zǎoshàng, wǒ zài gōngyuán kànjiàn yí wèi nǎinai zài jiāo tā de sūnnǚ qí jiǎotàchē.",
   "en": "This morning in the park, I saw a grandma teaching her granddaughter to ride a bike.",
   "status": "AI draft · needs review"
  },
@@ -1045,7 +1045,7 @@
  },
  {
   "zh": "我的母親是一位醫生，父親是一位老師。",
-  "pinyin": "Wǒ de mǔqīn shì yī wèi yīshēng, fùqīn shì yī wèi lǎoshī.",
+  "pinyin": "Wǒ de mǔqīn shì yí wèi yīshēng, fùqīn shì yí wèi lǎoshī.",
   "en": "My mother is a doctor, and my father is a teacher.",
   "status": "AI draft · needs review"
  },
@@ -1135,7 +1135,7 @@
  },
  {
   "zh": "我可能感冒了，身體不太舒服。",
-  "pinyin": "Wǒ kěnéng gǎnmào le, shēntǐ bù tài shūfu.",
+  "pinyin": "Wǒ kěnéng gǎnmào le, shēntǐ bú tài shūfu.",
   "en": "I may have caught a cold; I don't feel very well.",
   "status": "AI draft · needs review"
  },
@@ -1159,13 +1159,13 @@
  },
  {
   "zh": "因為他感冒了，所以臉色看起來不太好。",
-  "pinyin": "Yīnwèi tā gǎnmào le, suǒyǐ liǎnsè kàn qǐlái bù tài hǎo.",
+  "pinyin": "Yīnwèi tā gǎnmào le, suǒyǐ liǎnsè kàn qǐlái bú tài hǎo.",
   "en": "Because he has a cold, he looks rather pale.",
   "status": "AI draft · needs review"
  },
  {
   "zh": "老闆今天臉色不好，我們說話要小心一點。",
-  "pinyin": "Lǎobǎn jīntiān liǎnsè bù hǎo, wǒmen shuōhuà yào xiǎoxīn yīdiǎn.",
+  "pinyin": "Lǎobǎn jīntiān liǎnsè bù hǎo, wǒmen shuōhuà yào xiǎoxīn yìdiǎn.",
   "en": "The boss doesn't look happy today, so we should be careful what we say.",
   "status": "AI draft · needs review"
  },
@@ -1195,19 +1195,19 @@
  },
  {
   "zh": "妹妹買了一瓶新的洗髮精，有橘子的香味。",
-  "pinyin": "Mèimei mǎi le yī píng xīn de xǐfǎjīng, yǒu júzi de xiāngwèi.",
+  "pinyin": "Mèimei mǎi le yì píng xīn de xǐfǎjīng, yǒu júzi de xiāngwèi.",
   "en": "My younger sister bought a new bottle of shampoo; it smells like oranges.",
   "status": "AI draft · needs review"
  },
  {
   "zh": "夏天天氣太熱，所以我一天洗兩次澡。",
-  "pinyin": "Xiàtiān tiānqì tài rè, suǒyǐ wǒ yī tiān xǐ liǎng cì zǎo.",
+  "pinyin": "Xiàtiān tiānqì tài rè, suǒyǐ wǒ yì tiān xǐ liǎng cì zǎo.",
   "en": "It's too hot in summer, so I shower twice a day.",
   "status": "AI draft · needs review"
  },
  {
   "zh": "我送給他一個禮物，他很高興。",
-  "pinyin": "Wǒ sòng gěi tā yī gè lǐwù, tā hěn gāoxìng.",
+  "pinyin": "Wǒ sòng gěi tā yí gè lǐwù, tā hěn gāoxìng.",
   "en": "I gave him a present, and he was very happy.",
   "status": "AI draft · needs review"
  },
@@ -1291,7 +1291,7 @@
  },
  {
   "zh": "這部電影很無聊，我看不下去了。",
-  "pinyin": "Zhè bù diànyǐng hěn wúliáo, wǒ kàn bù xiàqù le.",
+  "pinyin": "Zhè bù diànyǐng hěn wúliáo, wǒ kàn bú xiàqù le.",
   "en": "This movie is so boring that I can't keep watching it.",
   "status": "AI draft · needs review"
  },
@@ -1339,7 +1339,7 @@
  },
  {
   "zh": "夏天的時候可以吃到新鮮的芒果是一件很開心的事。",
-  "pinyin": "Xiàtiān de shíhòu kěyǐ chī dào xīnxiān de mángguǒ shì yī jiàn hěn kāixīn de shì.",
+  "pinyin": "Xiàtiān de shíhòu kěyǐ chī dào xīnxiān de mángguǒ shì yí jiàn hěn kāixīn de shì.",
   "en": "Being able to eat fresh mangoes in summer makes me very happy.",
   "status": "AI draft · needs review"
  },
@@ -1405,7 +1405,7 @@
  },
  {
   "zh": "你應該早點回家，不要讓父母擔心。",
-  "pinyin": "Nǐ yīnggāi zǎo diǎn huíjiā, bùyào ràng fùmǔ dānxīn.",
+  "pinyin": "Nǐ yīnggāi zǎo diǎn huíjiā, búyào ràng fùmǔ dānxīn.",
   "en": "You should go home early and not make your parents worry.",
   "status": "AI draft · needs review"
  },
@@ -1429,7 +1429,7 @@
  },
  {
   "zh": "你不適合做這份工作。",
-  "pinyin": "Nǐ bù shìhé zuò zhè fèn gōngzuò.",
+  "pinyin": "Nǐ bú shìhé zuò zhè fèn gōngzuò.",
   "en": "You're not suited to this job.",
   "status": "AI draft · needs review"
  },
@@ -1447,7 +1447,7 @@
  },
  {
   "zh": "我昨天晚上什麼都沒吃，只吃了一碗泡麵。",
-  "pinyin": "Wǒ zuótiān wǎnshàng shénme dōu méi chī, zhǐ chī le yī wǎn pàomiàn.",
+  "pinyin": "Wǒ zuótiān wǎnshàng shénme dōu méi chī, zhǐ chī le yì wǎn pàomiàn.",
   "en": "I didn't eat anything last night except a bowl of instant noodles.",
   "status": "AI draft · needs review"
  },
@@ -1461,6 +1461,72 @@
   "zh": "我計畫下個周末去台南玩。",
   "pinyin": "Wǒ jìhuà xià gè zhōumò qù Táinán wán.",
   "en": "I'm planning to go to Tainan for fun next weekend.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "現在可以上網買東西，不必出門。",
+  "pinyin": "Xiànzài kěyǐ shàngwǎng mǎi dōngxi, búbì chūmén.",
+  "en": "Now you can shop online, so you don't have to go out.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "我都準備好了，你不必擔心。",
+  "pinyin": "Wǒ dōu zhǔnbèi hǎo le, nǐ búbì dānxīn.",
+  "en": "I'm all ready, so you don't need to worry.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "我今天買了很多水果，多吃一點，不用客氣。",
+  "pinyin": "Wǒ jīntiān mǎi le hěn duō shuǐguǒ, duō chī yìdiǎn, búyòng kèqì.",
+  "en": "I bought a lot of fruit today. Have some more, don't be shy.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "他不但會說英文，還會說德文。",
+  "pinyin": "Tā búdàn huì shuō Yīngwén, hái huì shuō Déwén.",
+  "en": "He can speak not only English but also German.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "我的皮包不見了，怎麼辦？",
+  "pinyin": "Wǒ de píbāo bújiàn le, zěnme bàn?",
+  "en": "My bag is missing. What should I do?",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "A：「謝謝你的幫忙。」",
+  "pinyin": "A: \"Xièxie nǐ de bāngmáng.\"",
+  "en": "\"Thank you for your help.\"",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "B：「不客氣。」",
+  "pinyin": "B: \"Bú kèqì.\"",
+  "en": "\"You're welcome.\"",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "雖然來台灣學中文很辛苦，不過也認識了很多外國朋友。",
+  "pinyin": "Suīrán lái Táiwān xué Zhōngwén hěn xīnkǔ, búguò yě rènshi le hěn duō wàiguó péngyǒu.",
+  "en": "Learning Chinese in Taiwan is hard, but I have also met many friends from other countries.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "你的中文說得不錯。",
+  "pinyin": "Nǐ de Zhōngwén shuō de búcuò.",
+  "en": "Your Chinese is pretty good.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "今天天氣不錯。",
+  "pinyin": "Jīntiān tiānqì búcuò.",
+  "en": "The weather is nice today.",
+  "status": "AI draft · needs review"
+ },
+ {
+  "zh": "我把車子停在附近的停車場。",
+  "pinyin": "Wǒ bǎ chēzi tíng zài fùjìn de tíngchēchǎng.",
+  "en": "I parked my car in a parking lot nearby.",
   "status": "AI draft · needs review"
  }
 ]

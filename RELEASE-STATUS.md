@@ -34,3 +34,20 @@ Repository: https://github.com/colinkristianti/reading-paths
 - The complete 190-character / 412-reading candidate catalog is connected. Topic mapping is still a draft; 137 characters currently have no assigned topic and remain available through Explore all characters. See [TOPIC-MAPPING-NOTES.md](TOPIC-MAPPING-NOTES.md).
 - The instruction page uses a short visual flow. Starting-check responses remain neutral and advance automatically.
 - Syntax checks passed for the modified JavaScript modules. Phone/browser visual QA and team editorial review are still needed before any student release.
+
+## Content follows TBCL 2026 + review Sheet — branch `fix-topics-and-placement`, 2026-12-03
+
+- Not on `main` yet. Merging to `main` deploys GitHub Pages.
+- The review Sheet 「一字多音平台｜學習內容資料庫」 has been restructured. Tabs: 總覽, 字與讀音, 生詞, 例句, 分級測驗, 平台介面文案, 主題參考架構. The old tabs were removed after checking that they held no team notes.
+- Platform content now comes from the Sheet tabs. Copy them into `content/sheet/*.json` and run `node apply-sheet.mjs && node build-sentence-annotations.mjs`.
+- Word pinyin, zhuyin and levels follow the TBCL 華語文詞表 2026 revision (CC BY 4.0). The platform shows the actual pronunciation, including 不/一 sandhi. The original tone is kept in the Sheet.
+- 102 reading pinyin got their missing first-tone marks.
+- 38 example lines now carry sandhi.
+- 8 previously unmatched words are now shown under 不 bù and 車 chē (不必, 不用, 不但, 不見了, 不客氣, 不過, 不錯, 停車場). Their 11 example lines are AI drafts awaiting review.
+- Nothing was removed: 190 characters, 412 readings, all earlier words and example lines. Reading IDs are unchanged, so saved progress carries over.
+- `tests.mjs`, `ui-flow-tests.mjs` and a full lesson walk-through all pass: 62 lessons, 779 steps.
+- Still open:
+  - Team proofreading in the Sheet.
+  - Proper English meanings for readings.
+  - 13 erhua or neutral-tone words marked 待確認.
+  - Phone QA.

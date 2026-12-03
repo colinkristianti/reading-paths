@@ -42,5 +42,5 @@ Source authored practice sentences are never labelled COCT quotations. Listening
 - 《臺灣華語文能力基準基礎詞彙表》的官方例句視為可直接上線（使用者決定 (a)），整段顯示；COCT 語料句仍須先核准才顯示。
 - 一個詞的例句欄若含多句，依句號／問號／驚嘆號與「;」拆開，各自標示 Sentence 1、Sentence 2…；連續的 A／B 對話合成同一則例句並標示 dialogue。
 - 每句附拼音、注音與英文翻譯。來源：`content/sentence-annotations.json`（以中文句子為鍵，欄位 `pinyin`、`en`、`status`），由 `node build-sentence-annotations.mjs` 產生 `dist/sentence-annotations.mjs`，注音由拼音自動轉換。
-- 拼音採原調、臺灣讀音、詞內連寫；其中出現在 TBCL 詞彙表的詞，聲調一律對齊 TBCL 詞表寫法（例如 一起 yìqǐ、不但 búdàn）。拼音與英文為 AI 草稿，狀態 `AI draft · needs review`，平台上註明「drafts under review」，需團隊校對後改為已核對。
-- 內容表新增或修改例句後，需同步補 `content/sentence-annotations.json` 對應句子並重新執行上述指令；缺少標注的句子仍會顯示中文，但沒有拼音與翻譯。
+- 拼音採臺灣讀音、詞內連寫，並標實際念法：「不」「一」依變調規則改調（例如 不是 búshì、一起 yìqǐ）；詞語拼音對齊《華語文詞表》2026 修訂版的實際念法，原調另記在 Sheet「生詞」的「原調（有變調時）」欄。（2026-12-03 決定）拼音與英文為 AI 草稿，狀態 `AI draft · needs review`，平台上註明「drafts under review」，需團隊校對後改為已核對。
+- 內容的校稿來源是 Google Sheet「一字多音平台｜學習內容資料庫」的「字與讀音」「生詞」「例句」分頁。Sheet 修改後，把這三個分頁存成 `content/sheet/*.json`，執行 `node apply-sheet.mjs && node build-sentence-annotations.mjs`，就會更新讀音、詞語（拼音、注音、2026 等級、英文）與例句標注；缺少標注的句子仍會顯示中文，但沒有拼音與翻譯。

@@ -4,19 +4,20 @@
     "spreadsheetId": "1aj9WxDh-trs9lhLyCp0woncU_tR9PISX8sFfnme9nvo",
     "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1aj9WxDh-trs9lhLyCp0woncU_tR9PISX8sFfnme9nvo/edit",
     "sheets": [
-      "字音清單",
-      "教材明細",
-      "主題分類"
+      "字與讀音",
+      "生詞",
+      "例句"
     ],
-    "generatedAt": "2026-11-29T05:36:03.140Z",
-    "notice": "Internal review catalog. Candidate readings and draft topic suggestions are not approved course content."
+    "generatedAt": "2026-12-03T02:28:06.527Z",
+    "notice": "Internal review catalog. Candidate readings and draft topic suggestions are not approved course content.",
+    "wordList": "TBCL 華語文詞表 2026 修訂版 (CC BY 4.0)"
   },
   "counts": {
     "characters": 190,
     "readings": 412,
-    "matchedWords": 208,
+    "matchedWords": 216,
     "allWordEntries": 230,
-    "unmatchedWords": 22,
+    "unmatchedWords": 14,
     "themeDraftCharacters": 53,
     "pendingTheme": 134
   },
@@ -46,7 +47,7 @@
           "id": "那-1",
           "order": "1",
           "zhuyin": "ㄋㄚ",
-          "pinyin": "na",
+          "pinyin": "nā",
           "pinyinNumeric": "na1",
           "officialExamples": "1.姓（如明代有那鑒）。2.那怕、那得、那能、那堪ˋ3.那麼、那個、剎（ㄔㄚ）那4.「受福不那。」（《詩經》",
           "dictionaryPage": "125",
@@ -179,7 +180,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1115"
             }
-          ]
+          ],
+          "meaning": "there"
         },
         {
           "id": "那-4",
@@ -260,7 +262,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "666"
             }
-          ]
+          ],
+          "meaning": "(someone) thought"
         },
         {
           "id": "為-2",
@@ -293,8 +296,8 @@
             },
             {
               "text": "為什麼",
-              "zhuyin": "ㄨㄟˋ ㄕㄣˊ ˙ㄇㄛ",
-              "pinyin": "wèishénme",
+              "zhuyin": "ㄨㄟˋ ㄕㄣˊ ˙ㄇㄜ",
+              "pinyin": "wèi shénme",
               "level": "第1*級",
               "partOfSpeech": "Phrase",
               "gloss": "why",
@@ -307,7 +310,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "455"
             }
-          ]
+          ],
+          "meaning": "because"
         }
       ]
     },
@@ -374,7 +378,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1286"
             }
-          ]
+          ],
+          "meaning": "extremely, terrifically,  terrible"
         },
         {
           "id": "得-2",
@@ -437,7 +442,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "362"
             }
-          ]
+          ],
+          "meaning": "to remember"
         }
       ]
     },
@@ -523,7 +529,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "344"
             }
-          ]
+          ],
+          "meaning": "fortunately"
         },
         {
           "id": "還-2",
@@ -671,7 +678,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "549"
             }
-          ]
+          ],
+          "meaning": "for example, for instance, analogy"
         },
         {
           "id": "比-2",
@@ -713,7 +721,7 @@
           "id": "頭-1",
           "order": "1",
           "zhuyin": "ㄊㄡˊ",
-          "pinyin": "toú",
+          "pinyin": "tóu",
           "pinyinNumeric": "tou2",
           "officialExamples": "1.白頭偕老、百尺竿頭、回頭2.指頭、石頭",
           "dictionaryPage": "131",
@@ -786,7 +794,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "517"
             }
-          ]
+          ],
+          "meaning": "to lower one’s head"
         },
         {
           "id": "頭-2",
@@ -849,7 +858,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "868"
             }
-          ]
+          ],
+          "meaning": "outside"
         }
       ]
     },
@@ -919,7 +929,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "384"
             }
-          ]
+          ],
+          "meaning": "joy; happiness"
         },
         {
           "id": "樂-2",
@@ -964,7 +975,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "730"
             }
-          ]
+          ],
+          "meaning": "music"
         }
       ]
     },
@@ -1159,7 +1171,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "195"
             }
-          ]
+          ],
+          "meaning": "they, them"
         }
       ]
     },
@@ -1295,7 +1308,7 @@
             },
             {
               "text": "差不多",
-              "zhuyin": "ㄔㄚ　 ㄅㄨˋ ㄉㄨㄛ",
+              "zhuyin": "ㄔㄚ ㄅㄨˋ ㄉㄨㄛ",
               "pinyin": "chābùduō",
               "level": "第2級",
               "partOfSpeech": "Vs",
@@ -1311,7 +1324,7 @@
             },
             {
               "text": "差不多",
-              "zhuyin": "ㄔㄚ　 ㄅㄨˋ ㄉㄨㄛ",
+              "zhuyin": "ㄔㄚ ㄅㄨˋ ㄉㄨㄛ",
               "pinyin": "chābùduō",
               "level": "第2級",
               "partOfSpeech": "Adv",
@@ -1340,14 +1353,134 @@
               "contentStatus": "核心教學候選",
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "36"
+            },
+            {
+              "text": "不必",
+              "zhuyin": "ㄅㄨˊ ㄅㄧˋ",
+              "pinyin": "búbì",
+              "level": "第3級",
+              "partOfSpeech": "Adv",
+              "gloss": "need not, not have to, not necessary",
+              "meaning": "",
+              "usage": "",
+              "sentence": "現在可以上網買東西，不必出門。我都準備好了，你不必擔心。",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「不必」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "979",
+              "originalTone": "bùbì｜ㄅㄨˋ ㄅㄧˋ"
+            },
+            {
+              "text": "不用",
+              "zhuyin": "ㄅㄨˊ ㄩㄥˋ",
+              "pinyin": "búyòng",
+              "level": "第3級",
+              "partOfSpeech": "Adv",
+              "gloss": "need not, not have to, not necessary",
+              "meaning": "",
+              "usage": "",
+              "sentence": "我今天買了很多水果，多吃一點，不用客氣。",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「不用」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "981",
+              "originalTone": "bùyòng｜ㄅㄨˋ ㄩㄥˋ"
+            },
+            {
+              "text": "不但",
+              "zhuyin": "ㄅㄨˊ ㄉㄢˋ",
+              "pinyin": "búdàn",
+              "level": "第3級",
+              "partOfSpeech": "Conj",
+              "gloss": "not only",
+              "meaning": "不只。",
+              "usage": "不但……，而且……;不但……，還……;不但……，也……",
+              "sentence": "他不但會說英文，還會說德文。;;",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「不但」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "980",
+              "originalTone": "bùdàn｜ㄅㄨˋ ㄉㄢˋ"
+            },
+            {
+              "text": "不見了",
+              "zhuyin": "ㄅㄨˊ ㄐㄧㄢˋ ˙ㄌㄜ",
+              "pinyin": "bújiànle",
+              "level": "第2*級",
+              "partOfSpeech": "詞組",
+              "gloss": "missing",
+              "meaning": "不知道東西在哪裡。",
+              "usage": "",
+              "sentence": "我的皮包不見了，怎麼辦？",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「不見了」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "774",
+              "originalTone": "bùjiànle｜ㄅㄨˋ ㄐㄧㄢˋ ˙ㄌㄜ"
+            },
+            {
+              "text": "不客氣",
+              "zhuyin": "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ",
+              "pinyin": "bú kèqì",
+              "level": "第2*級",
+              "partOfSpeech": "Phrase",
+              "gloss": "you're welcome, don't mention it",
+              "meaning": "別人說謝謝的時候，你會說的話。",
+              "usage": "",
+              "sentence": "A：「謝謝你的幫忙。」B：「不客氣。」",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「不客氣」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "775",
+              "originalTone": "bù kèqì｜ㄅㄨˋ ㄎㄜˋ ㄑㄧˋ"
+            },
+            {
+              "text": "不過",
+              "zhuyin": "ㄅㄨˊ ㄍㄨㄛˋ",
+              "pinyin": "búguò",
+              "level": "第2級",
+              "partOfSpeech": "Conj",
+              "gloss": "but, however",
+              "meaning": "但是。",
+              "usage": "",
+              "sentence": "雖然來台灣學中文很辛苦，不過也認識了很多外國朋友。",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「不過」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "554",
+              "originalTone": "bùguò｜ㄅㄨˋ ㄍㄨㄛˋ"
+            },
+            {
+              "text": "不錯",
+              "zhuyin": "ㄅㄨˊ ㄘㄨㄛˋ",
+              "pinyin": "búcuò",
+              "level": "第1*級",
+              "partOfSpeech": "Vs",
+              "gloss": "not bad, pretty good",
+              "meaning": "很好的。",
+              "usage": "",
+              "sentence": "你的中文說得不錯。今天天氣不錯。",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「不錯」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "279",
+              "originalTone": "bùcuò｜ㄅㄨˋ ㄘㄨㄛˋ"
             }
-          ]
+          ],
+          "meaning": "different, not the same"
         },
         {
           "id": "不-2",
           "order": "2",
           "zhuyin": "ㄈㄡ",
-          "pinyin": "fou",
+          "pinyin": "fōu",
           "pinyinNumeric": "fou1",
           "officialExamples": "1.百折不撓、不妨、不倒翁2.姓（如晉朝有不準）。3.「棠棣之華，鄂不韡韡。」（《詩經》）",
           "dictionaryPage": "49",
@@ -1361,7 +1494,7 @@
           "id": "不-3",
           "order": "3",
           "zhuyin": "ㄈㄨ",
-          "pinyin": "fu",
+          "pinyin": "fū",
           "pinyinNumeric": "fu1",
           "officialExamples": "1.百折不撓、不妨、不倒翁2.姓（如晉朝有不準）。3.「棠棣之華，鄂不韡韡。」（《詩經》）",
           "dictionaryPage": "49",
@@ -1456,7 +1589,7 @@
             },
             {
               "text": "正好",
-              "zhuyin": "ㄓㄥˋ　ㄏㄠˇ",
+              "zhuyin": "ㄓㄥˋ ㄏㄠˇ",
               "pinyin": "zhènghǎo",
               "level": "第3*級",
               "partOfSpeech": "Adv",
@@ -1472,7 +1605,7 @@
             },
             {
               "text": "好處",
-              "zhuyin": "ㄏㄠˇ  ㄔㄨˋ",
+              "zhuyin": "ㄏㄠˇ ㄔㄨˋ",
               "pinyin": "hǎochù",
               "level": "第3級",
               "partOfSpeech": "N",
@@ -1492,7 +1625,7 @@
               "pinyin": "hǎoxiàng",
               "level": "第2級",
               "partOfSpeech": "Adv",
-              "gloss": "it seems…",
+              "gloss": "to seem",
               "meaning": "讓看或是聽的人覺得是這樣。",
               "usage": "",
               "sentence": "這個電腦好像有問題，不能上網了。",
@@ -1540,7 +1673,7 @@
               "pinyin": "zuìhǎo",
               "level": "第3級",
               "partOfSpeech": "Adv",
-              "gloss": "(you) had better",
+              "gloss": "best",
               "meaning": "建議別人應該怎麼做。",
               "usage": "",
               "sentence": "有糖的飲料容易讓人變胖，最好不要喝太多",
@@ -1566,7 +1699,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1042"
             }
-          ]
+          ],
+          "meaning": "good; well"
         },
         {
           "id": "好-2",
@@ -1580,7 +1714,8 @@
           "dictionaryStatus": "注音轉寫｜待抽樣校對",
           "teachingDecision": "暫不納入（待補 TBCL 詞例）",
           "editorialNotes": "目前教材明細沒有此讀音可直接對應的 TBCL 詞語例；教育部讀音與詞語例仍保留，待補充詞例或團隊覆核。",
-          "words": []
+          "words": [],
+          "meaning": "to be fond of; inclined toward"
         }
       ]
     },
@@ -1733,7 +1868,7 @@
             {
               "text": "可愛",
               "zhuyin": "ㄎㄜˇ ㄞˋ",
-              "pinyin": "kěài",
+              "pinyin": "kě'ài",
               "level": "第2級",
               "partOfSpeech": "Vs",
               "gloss": "cute",
@@ -1762,7 +1897,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "847"
             }
-          ]
+          ],
+          "meaning": "allowed"
         },
         {
           "id": "可-2",
@@ -1974,8 +2110,8 @@
             },
             {
               "text": "早上",
-              "zhuyin": "ㄗㄠˇ ㄕㄤˋ",
-              "pinyin": "zǎoshàng",
+              "zhuyin": "ㄗㄠˇ ˙ㄕㄤ",
+              "pinyin": "zǎoshang",
               "level": "第1級",
               "partOfSpeech": "N",
               "gloss": "morning",
@@ -1986,7 +2122,8 @@
               "readingMatchStatus": "已對應｜詞語注音與教育部讀音一致",
               "contentStatus": "核心教學候選",
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
-              "sourceRow": "242"
+              "sourceRow": "242",
+              "originalTone": "zǎoshàng｜ㄗㄠˇ ㄕㄤˋ"
             },
             {
               "text": "馬上",
@@ -2006,8 +2143,8 @@
             },
             {
               "text": "晚上",
-              "zhuyin": "ㄨㄢˇ ㄕㄤˋ",
-              "pinyin": "wǎnshàng",
+              "zhuyin": "ㄨㄢˇ ˙ㄕㄤ",
+              "pinyin": "wǎnshang",
               "level": "第1級",
               "partOfSpeech": "N",
               "gloss": "at night",
@@ -2018,7 +2155,8 @@
               "readingMatchStatus": "已對應｜詞語注音與教育部讀音一致",
               "contentStatus": "核心教學候選",
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
-              "sourceRow": "189"
+              "sourceRow": "189",
+              "originalTone": "wǎnshàng｜ㄨㄢˇ ㄕㄤˋ"
             },
             {
               "text": "樓上",
@@ -2036,7 +2174,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "860"
             }
-          ]
+          ],
+          "meaning": "morning"
         }
       ]
     },
@@ -2068,7 +2207,7 @@
           "id": "家-1",
           "order": "1",
           "zhuyin": "ㄍㄨ",
-          "pinyin": "gu",
+          "pinyin": "gū",
           "pinyinNumeric": "gu1",
           "officialExamples": "1.大家（對女子的尊稱）、阿家2.扮家家酒、大家（世家望族、專家、眾人）、農家、家庭、咱家",
           "dictionaryPage": "71",
@@ -2082,7 +2221,7 @@
           "id": "家-2",
           "order": "2",
           "zhuyin": "ㄐㄧㄚ",
-          "pinyin": "jia",
+          "pinyin": "jiā",
           "pinyinNumeric": "jia1",
           "officialExamples": "1.大家（對女子的尊稱）、阿家2.扮家家酒、大家（世家望族、專家、眾人）、農家、家庭、咱家",
           "dictionaryPage": "71",
@@ -2125,7 +2264,7 @@
             },
             {
               "text": "家具",
-              "zhuyin": "ㄐㄧㄚ　 ㄐㄩˋ",
+              "zhuyin": "ㄐㄧㄚ ㄐㄩˋ",
               "pinyin": "jiājù",
               "level": "第3*級",
               "partOfSpeech": "N",
@@ -2203,7 +2342,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "758"
             }
-          ]
+          ],
+          "meaning": "everybody, everyone"
         }
       ]
     },
@@ -2233,7 +2373,7 @@
           "id": "中-1",
           "order": "1",
           "zhuyin": "ㄓㄨㄥ",
-          "pinyin": "zhong",
+          "pinyin": "zhōng",
           "pinyinNumeric": "zhong1",
           "officialExamples": "1.中途、中立、中學、中央、適中2.中的、中毒、中聽、中看不中用、中肯、中意",
           "dictionaryPage": "49",
@@ -2418,7 +2558,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1284"
             }
-          ]
+          ],
+          "meaning": "noon, midday"
         },
         {
           "id": "中-2",
@@ -2486,7 +2627,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "172"
             }
-          ]
+          ],
+          "meaning": "to sleep"
         },
         {
           "id": "覺-2",
@@ -2565,7 +2707,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "362"
             }
-          ]
+          ],
+          "meaning": "feeling"
         }
       ]
     },
@@ -2933,7 +3076,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1344"
             }
-          ]
+          ],
+          "meaning": "a (calendar) date"
         },
         {
           "id": "日-2",
@@ -2975,7 +3119,7 @@
           "id": "期-1",
           "order": "1",
           "zhuyin": "ㄐㄧ",
-          "pinyin": "ji",
+          "pinyin": "jī",
           "pinyinNumeric": "ji1",
           "officialExamples": "1.期服、期年2.期待、期限、期望、日期",
           "dictionaryPage": "87",
@@ -3078,7 +3222,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1200"
             }
-          ]
+          ],
+          "meaning": "week"
         }
       ]
     },
@@ -3106,7 +3251,7 @@
           "id": "車-1",
           "order": "1",
           "zhuyin": "ㄔㄜ",
-          "pinyin": "che",
+          "pinyin": "chē",
           "pinyinNumeric": "che1",
           "officialExamples": "1.閉門造車、輔車相依、汽車、學富五車、車裂、車衣服、安步當車；姓（如漢代有車順）。2.車馬炮",
           "dictionaryPage": "123",
@@ -3306,14 +3451,31 @@
               "contentStatus": "核心教學候選",
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1071"
+            },
+            {
+              "text": "停車場",
+              "zhuyin": "ㄊㄧㄥˊ ㄔㄜ ㄔㄤˇ",
+              "pinyin": "tíngchēchǎng",
+              "level": "第3級",
+              "partOfSpeech": "N",
+              "gloss": "parking lot",
+              "meaning": "停車的地方。",
+              "usage": "一座停車場",
+              "sentence": "我把車子停在附近的停車場。",
+              "source": "TBCL 基礎詞彙表",
+              "readingMatchStatus": "已對應｜依 TBCL 2026 原調對應（實際念法有變調）",
+              "contentStatus": "核心教學候選",
+              "notes": "TBCL 詞語「停車場」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
+              "sourceRow": "1168"
             }
-          ]
+          ],
+          "meaning": "bus"
         },
         {
           "id": "車-2",
           "order": "2",
           "zhuyin": "ㄐㄩ（限讀）",
-          "pinyin": "ju",
+          "pinyin": "jū",
           "pinyinNumeric": "ju1",
           "officialExamples": "1.閉門造車、輔車相依、汽車、學富五車、車裂、車衣服、安步當車；姓（如漢代有車順）。2.車馬炮",
           "dictionaryPage": "123",
@@ -3349,7 +3511,7 @@
           "id": "聽-1",
           "order": "1",
           "zhuyin": "ㄊㄧㄥ",
-          "pinyin": "ting",
+          "pinyin": "tīng",
           "pinyinNumeric": "ting1",
           "officialExamples": "1.不中聽、聽講、聽戲、「誠宜開張聖聽。」（三國蜀．諸葛亮〈出師表〉）2.聽憑尊便、聽天由命、聽其自然、垂簾聽政",
           "dictionaryPage": "109",
@@ -3406,7 +3568,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "691"
             }
-          ]
+          ],
+          "meaning": "to hear"
         },
         {
           "id": "聽-2",
@@ -3473,7 +3636,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "756"
             }
-          ]
+          ],
+          "meaning": "department store"
         },
         {
           "id": "百-2",
@@ -3572,7 +3736,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "120"
             }
-          ]
+          ],
+          "meaning": "where"
         },
         {
           "id": "哪-2",
@@ -3656,7 +3821,7 @@
             {
               "text": "女兒",
               "zhuyin": "ㄋㄩˇ ㄦˊ",
-              "pinyin": "nǚér",
+              "pinyin": "nǚ'ér",
               "level": "第1級",
               "partOfSpeech": "N",
               "gloss": "daughter",
@@ -3685,7 +3850,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "41"
             }
-          ]
+          ],
+          "meaning": "daughter"
         }
       ]
     },
@@ -3741,7 +3907,7 @@
             {
               "text": "女兒",
               "zhuyin": "ㄋㄩˇ ㄦˊ",
-              "pinyin": "nǚér",
+              "pinyin": "nǚ'ér",
               "level": "第1級",
               "partOfSpeech": "N",
               "gloss": "daughter",
@@ -3756,7 +3922,7 @@
             },
             {
               "text": "孫女",
-              "zhuyin": "ㄙㄨㄣ　 ㄋㄩˇ",
+              "zhuyin": "ㄙㄨㄣ ㄋㄩˇ",
               "pinyin": "sūnnǚ",
               "level": "第3*級",
               "partOfSpeech": "N",
@@ -3770,7 +3936,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1425"
             }
-          ]
+          ],
+          "meaning": "girl, female, woman"
         },
         {
           "id": "女-2",
@@ -3858,7 +4025,7 @@
           "id": "喝-1",
           "order": "1",
           "zhuyin": "ㄏㄜ",
-          "pinyin": "he",
+          "pinyin": "hē",
           "pinyinNumeric": "he1",
           "officialExamples": "1.大吃大喝、喝湯、喝西北風2.喝令、喝采、呼喝",
           "dictionaryPage": "63",
@@ -3949,7 +4116,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "29"
             }
-          ]
+          ],
+          "meaning": "brothers"
         },
         {
           "id": "弟-2",
@@ -3992,7 +4160,7 @@
           "id": "親-1",
           "order": "1",
           "zhuyin": "ㄑㄧㄣ",
-          "pinyin": "qin",
+          "pinyin": "qīn",
           "pinyinNumeric": "qin1",
           "officialExamples": "1.親近、親戚、親兄弟、親熱、親吻2.親家、親翁",
           "dictionaryPage": "119",
@@ -4033,7 +4201,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1110"
             }
-          ]
+          ],
+          "meaning": "father"
         },
         {
           "id": "親-2",
@@ -4124,7 +4293,7 @@
           "id": "華-1",
           "order": "1",
           "zhuyin": "ㄏㄨㄚ",
-          "pinyin": "hua",
+          "pinyin": "huā",
           "pinyinNumeric": "hua1",
           "officialExamples": "1.春華（同「春花」）2.樸實無華、富貴榮華、光華、華人、精華3.華山（山名）；姓（如三國魏有華歆）。",
           "dictionaryPage": "113",
@@ -4163,7 +4332,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1049"
             }
-          ]
+          ],
+          "meaning": "Chinese"
         },
         {
           "id": "華-3",
@@ -4205,7 +4375,7 @@
           "id": "當-1",
           "order": "1",
           "zhuyin": "ㄉㄤ",
-          "pinyin": "dang",
+          "pinyin": "dāng",
           "pinyinNumeric": "dang1",
           "officialExamples": "1.門當戶對、當年、當機立斷、當權、當選、當時、當作（應該作）、安步當車2.當鋪、當作（視同、認為）、勾當、適當",
           "dictionaryPage": "101",
@@ -4218,7 +4388,7 @@
               "text": "便當",
               "zhuyin": "ㄅㄧㄢˋ ㄉㄤ",
               "pinyin": "biàndāng",
-              "level": "第3*級",
+              "level": "第3級",
               "partOfSpeech": "N",
               "gloss": "bento (a meal in a partitioned box), lunchbox",
               "meaning": "把一餐要吃的食物放在盒子裡，當作午餐或晚餐。",
@@ -4294,7 +4464,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "566"
             }
-          ]
+          ],
+          "meaning": "bento (a meal in a partitioned box), lunchbox"
         },
         {
           "id": "當-2",
@@ -4382,7 +4553,7 @@
           "id": "啊-1",
           "order": "1",
           "zhuyin": "ㄚ",
-          "pinyin": "a",
+          "pinyin": "ā",
           "pinyinNumeric": "a1",
           "officialExamples": "1.「啊！失火了！」、「啊！你說甚麼？」2.「不錯啊！」",
           "dictionaryPage": "63",
@@ -4458,7 +4629,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "731"
             }
-          ]
+          ],
+          "meaning": "a line; a trade or business"
         },
         {
           "id": "行-2",
@@ -4525,7 +4697,7 @@
               "pinyin": "liúxíng",
               "level": "第3級",
               "partOfSpeech": "Vs",
-              "gloss": "(of a style of clothing, song,  etc.) popular",
+              "gloss": "popular",
               "meaning": "在一段時間裡，很多人喜歡的東西或是事情。",
               "usage": "流行音樂，流行文化",
               "sentence": "雖然每年流行的顏色不同，但是我大部分都穿黑色的衣服。",
@@ -4567,7 +4739,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "638"
             }
-          ]
+          ],
+          "meaning": "to go; to be possible"
         },
         {
           "id": "行-4",
@@ -4610,7 +4783,7 @@
           "id": "身-1",
           "order": "1",
           "zhuyin": "ㄕㄣ",
-          "pinyin": "shen",
+          "pinyin": "shēn",
           "pinyinNumeric": "shen1",
           "officialExamples": "1.本身、大顯身手、身體、腰身2.身毒（古國名）",
           "dictionaryPage": "123",
@@ -4683,13 +4856,14 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "428"
             }
-          ]
+          ],
+          "meaning": "Height"
         },
         {
           "id": "身-2",
           "order": "2",
           "zhuyin": "ㄐㄩㄢ（限讀）",
-          "pinyin": "juan",
+          "pinyin": "juān",
           "pinyinNumeric": "juan1",
           "officialExamples": "1.本身、大顯身手、身體、腰身2.身毒（古國名）",
           "dictionaryPage": "123",
@@ -4753,7 +4927,7 @@
             },
             {
               "text": "臉色",
-              "zhuyin": "ㄌㄧㄢˇ　ㄙㄜˋ",
+              "zhuyin": "ㄌㄧㄢˇ ㄙㄜˋ",
               "pinyin": "liǎnsè",
               "level": "第3*級",
               "partOfSpeech": "N",
@@ -4783,7 +4957,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "722"
             }
-          ]
+          ],
+          "meaning": "golden (color)"
         },
         {
           "id": "色-2",
@@ -4826,7 +5001,7 @@
           "id": "思-1",
           "order": "1",
           "zhuyin": "ㄙ",
-          "pinyin": "si",
+          "pinyin": "sī",
           "pinyinNumeric": "si1",
           "officialExamples": "1.相思、思慕、思考、思前想後、文思泉湧2.「于思于思，棄甲復來。」（《左傳》）",
           "dictionaryPage": "77",
@@ -4840,7 +5015,7 @@
           "id": "思-2",
           "order": "2",
           "zhuyin": "ㄙㄞ",
-          "pinyin": "sai",
+          "pinyin": "sāi",
           "pinyinNumeric": "sai1",
           "officialExamples": "1.相思、思慕、思考、思前想後、文思泉湧2.「于思于思，棄甲復來。」（《左傳》）",
           "dictionaryPage": "77",
@@ -4876,7 +5051,7 @@
           "id": "差-1",
           "order": "1",
           "zhuyin": "ㄔㄚ",
-          "pinyin": "cha",
+          "pinyin": "chā",
           "pinyinNumeric": "cha1",
           "officialExamples": "1.差不多、差勁、差數2.夫差（人名）、差遣、出差、郵差3.參（ㄘㄣ）差4.景差（人名）",
           "dictionaryPage": "73",
@@ -4887,7 +5062,7 @@
           "words": [
             {
               "text": "差不多",
-              "zhuyin": "ㄔㄚ　 ㄅㄨˋ ㄉㄨㄛ",
+              "zhuyin": "ㄔㄚ ㄅㄨˋ ㄉㄨㄛ",
               "pinyin": "chābùduō",
               "level": "第2級",
               "partOfSpeech": "Vs",
@@ -4903,7 +5078,7 @@
             },
             {
               "text": "差不多",
-              "zhuyin": "ㄔㄚ　 ㄅㄨˋ ㄉㄨㄛ",
+              "zhuyin": "ㄔㄚ ㄅㄨˋ ㄉㄨㄛ",
               "pinyin": "chābùduō",
               "level": "第2級",
               "partOfSpeech": "Adv",
@@ -4933,13 +5108,14 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1411"
             }
-          ]
+          ],
+          "meaning": "about the same"
         },
         {
           "id": "差-2",
           "order": "2",
           "zhuyin": "ㄔㄞ",
-          "pinyin": "chai",
+          "pinyin": "chāi",
           "pinyinNumeric": "chai1",
           "officialExamples": "1.差不多、差勁、差數2.夫差（人名）、差遣、出差、郵差3.參（ㄘㄣ）差4.景差（人名）",
           "dictionaryPage": "73",
@@ -4953,7 +5129,7 @@
           "id": "差-3",
           "order": "3",
           "zhuyin": "ㄘ",
-          "pinyin": "ci",
+          "pinyin": "cī",
           "pinyinNumeric": "ci1",
           "officialExamples": "1.差不多、差勁、差數2.夫差（人名）、差遣、出差、郵差3.參（ㄘㄣ）差4.景差（人名）",
           "dictionaryPage": "73",
@@ -4967,7 +5143,7 @@
           "id": "差-4",
           "order": "4",
           "zhuyin": "ㄘㄨㄛ（限讀）",
-          "pinyin": "cuo",
+          "pinyin": "cuō",
           "pinyinNumeric": "cuo1",
           "officialExamples": "1.差不多、差勁、差數2.夫差（人名）、差遣、出差、郵差3.參（ㄘㄣ）差4.景差（人名）",
           "dictionaryPage": "73",
@@ -5172,7 +5348,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "930"
             }
-          ]
+          ],
+          "meaning": "toilet, lavatory, washroom"
         },
         {
           "id": "洗-2",
@@ -5215,7 +5392,7 @@
           "id": "興-1",
           "order": "1",
           "zhuyin": "ㄒㄧㄥ",
-          "pinyin": "xing",
+          "pinyin": "xīng",
           "pinyinNumeric": "xing1",
           "officialExamples": "1.興奮、興建、興旺2.高興、興趣、興匆匆",
           "dictionaryPage": "111",
@@ -5270,7 +5447,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1197"
             }
-          ]
+          ],
+          "meaning": "glad, happy, cheerful"
         }
       ]
     },
@@ -5298,7 +5476,7 @@
           "id": "漂-1",
           "order": "1",
           "zhuyin": "ㄆㄧㄠ",
-          "pinyin": "piao",
+          "pinyin": "piāo",
           "pinyinNumeric": "piao1",
           "officialExamples": "1.漂泊、漂浮、打水漂兒2.漂白、漂布、漂染3.漂亮",
           "dictionaryPage": "95",
@@ -5351,7 +5529,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第1*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "414"
             }
-          ]
+          ],
+          "meaning": "beautiful, pretty"
         }
       ]
     },
@@ -5377,7 +5556,7 @@
           "id": "於-1",
           "order": "1",
           "zhuyin": "ㄨ",
-          "pinyin": "wu",
+          "pinyin": "wū",
           "pinyinNumeric": "wu1",
           "officialExamples": "1.於菟、於戲（ㄨㄏㄨ，同「鳴呼」）2.定於一尊、於今、於是、於事無補",
           "dictionaryPage": "85",
@@ -5428,7 +5607,7 @@
           "id": "觀-1",
           "order": "1",
           "zhuyin": "ㄍㄨㄢ",
-          "pinyin": "guan",
+          "pinyin": "guān",
           "pinyinNumeric": "guan1",
           "officialExamples": "1.美觀、參觀2.道觀、宮觀、貞觀之治",
           "dictionaryPage": "119",
@@ -5453,7 +5632,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1255"
             }
-          ]
+          ],
+          "meaning": "to look around"
         },
         {
           "id": "觀-2",
@@ -5569,7 +5749,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1369"
             }
-          ]
+          ],
+          "meaning": "to understand, to to comprehend"
         },
         {
           "id": "解-2",
@@ -5623,7 +5804,7 @@
           "id": "般-1",
           "order": "1",
           "zhuyin": "ㄅㄛ",
-          "pinyin": "bo",
+          "pinyin": "bō",
           "pinyinNumeric": "bo1",
           "officialExamples": "ˇ1.般若（ㄖㄜ）2.這般、一般、萬般3.般樂、般桓",
           "dictionaryPage": "111",
@@ -5637,7 +5818,7 @@
           "id": "般-2",
           "order": "2",
           "zhuyin": "ㄅㄢ",
-          "pinyin": "ban",
+          "pinyin": "bān",
           "pinyinNumeric": "ban1",
           "officialExamples": "ˇ1.般若（ㄖㄜ）2.這般、一般、萬般3.般樂、般桓",
           "dictionaryPage": "111",
@@ -5660,7 +5841,8 @@
               "readingMatchStatus": "已對應｜詞語注音與教育部讀音一致",
               "contentStatus": "核心教學候選",
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
-              "sourceRow": "1473"
+              "sourceRow": "1473",
+              "originalTone": "yībān｜ㄧ ㄅㄢ"
             },
             {
               "text": "一般",
@@ -5676,9 +5858,11 @@
               "readingMatchStatus": "已對應｜詞語注音與教育部讀音一致",
               "contentStatus": "核心教學候選",
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
-              "sourceRow": "1474"
+              "sourceRow": "1474",
+              "originalTone": "yībān｜ㄧ ㄅㄢ"
             }
-          ]
+          ],
+          "meaning": "common, ordinary"
         },
         {
           "id": "般-3",
@@ -5766,7 +5950,7 @@
           "id": "殺-1",
           "order": "1",
           "zhuyin": "ㄕㄚ",
-          "pinyin": "sha",
+          "pinyin": "shā",
           "pinyinNumeric": "sha1",
           "officialExamples": "1.殺風景、殺價、殺青、殺一儆百2.其勢稍殺、「親親之殺也。」（《禮記》）",
           "dictionaryPage": "91",
@@ -5814,7 +5998,7 @@
           "id": "妻-1",
           "order": "1",
           "zhuyin": "ㄑㄧ",
-          "pinyin": "qi",
+          "pinyin": "qī",
           "pinyinNumeric": "qi1",
           "officialExamples": "1.夫妻、妻子2.以女妻之",
           "dictionaryPage": "69",
@@ -5876,7 +6060,7 @@
           "id": "厭-2",
           "order": "2",
           "zhuyin": "ㄧㄢ（限讀）",
-          "pinyin": "yan",
+          "pinyin": "yān",
           "pinyinNumeric": "yan1",
           "officialExamples": "1.討厭、貪得無厭、會厭2.厭厭",
           "dictionaryPage": "59",
@@ -5913,7 +6097,7 @@
           "id": "阿-1",
           "order": "1",
           "zhuyin": "ㄜ",
-          "pinyin": "e",
+          "pinyin": "ē",
           "pinyinNumeric": "e1",
           "officialExamples": "1.山阿、阿彌陀佛、阿房宮、阿膠、阿諛；姓（如唐代有阿光進）。2.阿伯、阿斗",
           "dictionaryPage": "129",
@@ -5927,7 +6111,7 @@
           "id": "阿-2",
           "order": "2",
           "zhuyin": "ㄚ",
-          "pinyin": "a",
+          "pinyin": "ā",
           "pinyinNumeric": "a1",
           "officialExamples": "1.山阿、阿彌陀佛、阿房宮、阿膠、阿諛；姓（如唐代有阿光進）。2.阿伯、阿斗",
           "dictionaryPage": "129",
@@ -5952,7 +6136,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "754"
             }
-          ]
+          ],
+          "meaning": "aunt, auntie"
         }
       ]
     },
@@ -5978,7 +6163,7 @@
           "id": "啦-1",
           "order": "1",
           "zhuyin": "ㄌㄚ",
-          "pinyin": "la",
+          "pinyin": "lā",
           "pinyinNumeric": "la1",
           "officialExamples": "1.啪啦、啦啦隊2.「他來啦！」、「好啦！」",
           "dictionaryPage": "63",
@@ -6070,7 +6255,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1186"
             }
-          ]
+          ],
+          "meaning": "boring"
         },
         {
           "id": "無-2",
@@ -6112,7 +6298,7 @@
           "id": "乾-1",
           "order": "1",
           "zhuyin": "ㄍㄢ",
-          "pinyin": "gan",
+          "pinyin": "gān",
           "pinyinNumeric": "gan1",
           "officialExamples": "1.餅乾、乾杯、乾淨、乾脆2.乾卦（《易經》卦名）、乾坤、乾乾；姓（如唐代有乾彥思）。",
           "dictionaryPage": "49",
@@ -6153,7 +6339,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "976"
             }
-          ]
+          ],
+          "meaning": "clean"
         },
         {
           "id": "乾-2",
@@ -6196,7 +6383,7 @@
           "id": "參-1",
           "order": "1",
           "zhuyin": "ㄕㄣ",
-          "pinyin": "shen",
+          "pinyin": "shēn",
           "pinyinNumeric": "shen1",
           "officialExamples": "1.動如參商、人參2.參觀、參考、參加3.參差（ㄘ）",
           "dictionaryPage": "59",
@@ -6210,7 +6397,7 @@
           "id": "參-2",
           "order": "2",
           "zhuyin": "ㄘㄢ",
-          "pinyin": "can",
+          "pinyin": "cān",
           "pinyinNumeric": "can1",
           "officialExamples": "1.動如參商、人參2.參觀、參考、參加3.參差（ㄘ）",
           "dictionaryPage": "59",
@@ -6251,13 +6438,14 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1255"
             }
-          ]
+          ],
+          "meaning": "to join, to attend"
         },
         {
           "id": "參-3",
           "order": "3",
           "zhuyin": "ㄘㄣ",
-          "pinyin": "cen",
+          "pinyin": "cēn",
           "pinyinNumeric": "cen1",
           "officialExamples": "1.動如參商、人參2.參觀、參考、參加3.參差（ㄘ）",
           "dictionaryPage": "59",
@@ -6294,7 +6482,7 @@
           "id": "讀-1",
           "order": "1",
           "zhuyin": "ㄉㄡˋ",
-          "pinyin": "doù",
+          "pinyin": "dòu",
           "pinyinNumeric": "dou4",
           "officialExamples": "1.句讀2.讀本、讀書、攻讀",
           "dictionaryPage": "121",
@@ -6333,7 +6521,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1018"
             }
-          ]
+          ],
+          "meaning": "to read, to study"
         }
       ]
     },
@@ -6359,7 +6548,7 @@
           "id": "查-1",
           "order": "1",
           "zhuyin": "ㄓㄚ",
-          "pinyin": "zha",
+          "pinyin": "zhā",
           "pinyinNumeric": "zha1",
           "officialExamples": "1.姓（如五代時有查文徽）。2.調查、檢查",
           "dictionaryPage": "87",
@@ -6410,7 +6599,7 @@
           "id": "鮮-1",
           "order": "1",
           "zhuyin": "ㄒㄧㄢ",
-          "pinyin": "xian",
+          "pinyin": "xiān",
           "pinyinNumeric": "xian1",
           "officialExamples": "1.海鮮、新鮮、朝鮮、數（ㄕˋㄨㄛ）見不鮮2.鮮少、鮮有、「故君子之道鮮矣。」（《易經》）",
           "dictionaryPage": "133",
@@ -6451,7 +6640,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1194"
             }
-          ]
+          ],
+          "meaning": "seafood"
         },
         {
           "id": "鮮-2",
@@ -6491,7 +6681,7 @@
           "id": "呀-1",
           "order": "1",
           "zhuyin": "ㄒㄧㄚ",
-          "pinyin": "xia",
+          "pinyin": "xiā",
           "pinyinNumeric": "xia1",
           "officialExamples": "1.呀然（吃驚張口貌）、「汝口開呀呀。」（唐．韓愈〈月蝕〉詩）2.呀的一聲、呀然（開、關門聲）、「哎呀！下大雨了！」3.「他呀，總是這樣！」",
           "dictionaryPage": "61",
@@ -6505,7 +6695,7 @@
           "id": "呀-2",
           "order": "2",
           "zhuyin": "ㄧㄚ",
-          "pinyin": "ya",
+          "pinyin": "yā",
           "pinyinNumeric": "ya1",
           "officialExamples": "1.呀然（吃驚張口貌）、「汝口開呀呀。」（唐．韓愈〈月蝕〉詩）2.呀的一聲、呀然（開、關門聲）、「哎呀！下大雨了！」3.「他呀，總是這樣！」",
           "dictionaryPage": "61",
@@ -6556,7 +6746,7 @@
           "id": "答-1",
           "order": "1",
           "zhuyin": "ㄉㄚ",
-          "pinyin": "da",
+          "pinyin": "dā",
           "pinyinNumeric": "da1",
           "officialExamples": "1.答應、羞答答2.答數、回答",
           "dictionaryPage": "105",
@@ -6614,7 +6804,7 @@
             {
               "text": "答案",
               "zhuyin": "ㄉㄚˊ ㄢˋ",
-              "pinyin": "dáàn",
+              "pinyin": "dá'àn",
               "level": "第3*級",
               "partOfSpeech": "N",
               "gloss": "answer",
@@ -6627,7 +6817,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1279"
             }
-          ]
+          ],
+          "meaning": "to reply, to answer"
         }
       ]
     },
@@ -6703,7 +6894,7 @@
           "id": "折-1",
           "order": "1",
           "zhuyin": "ㄓㄜ",
-          "pinyin": "zhe",
+          "pinyin": "zhē",
           "pinyinNumeric": "zhe1",
           "officialExamples": "1.折莫（同「遮莫」）、折騰2.百折不撓、打折、折扣、挫折3.折本、折耗",
           "dictionaryPage": "79",
@@ -6742,7 +6933,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1001"
             }
-          ]
+          ],
+          "meaning": "discount"
         },
         {
           "id": "折-3",
@@ -6809,7 +7001,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1094"
             }
-          ]
+          ],
+          "meaning": "to sweat"
         },
         {
           "id": "汗-2",
@@ -6890,7 +7083,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "809"
             }
-          ]
+          ],
+          "meaning": "belly, stomach"
         }
       ]
     },
@@ -7006,7 +7200,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "915"
             }
-          ]
+          ],
+          "meaning": "dormitory, dorm room"
         }
       ]
     },
@@ -7046,7 +7241,7 @@
           "id": "臭-2",
           "order": "2",
           "zhuyin": "ㄔㄡˋ",
-          "pinyin": "choù",
+          "pinyin": "chòu",
           "pinyinNumeric": "chou4",
           "officialExamples": "1.臭味相投（指氣味，屬中性義）、無臭無味2.腥臭、臭皮囊、臭罵一頓、臭味相投（指不好的氣味，屬貶義）",
           "dictionaryPage": "111",
@@ -7135,7 +7330,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "915"
             }
-          ]
+          ],
+          "meaning": "dormitory, dorm room"
         }
       ]
     },
@@ -7223,7 +7419,7 @@
           "id": "待-1",
           "order": "1",
           "zhuyin": "ㄉㄞ",
-          "pinyin": "dai",
+          "pinyin": "dāi",
           "pinyinNumeric": "dai1",
           "officialExamples": "1.待不了、待一會兒2.待人接物、待遇、對待、坐以待斃",
           "dictionaryPage": "75",
@@ -7333,7 +7529,7 @@
           "id": "惡-2",
           "order": "2",
           "zhuyin": "ㄨ",
-          "pinyin": "wu",
+          "pinyin": "wū",
           "pinyinNumeric": "wu1",
           "officialExamples": "1.欺善怕惡、罪惡、惡化2.「惡！是何言也？」（《孟子》）3.可惡、羞惡之心、厭惡",
           "dictionaryPage": "77",
@@ -7381,7 +7577,7 @@
           "id": "勝-1",
           "order": "1",
           "zhuyin": "ㄕㄥ",
-          "pinyin": "sheng",
+          "pinyin": "shēng",
           "pinyinNumeric": "sheng1",
           "officialExamples": "1.不勝枚舉、勝任2.尋幽覽勝、戰勝",
           "dictionaryPage": "57",
@@ -7429,7 +7625,7 @@
           "id": "禁-1",
           "order": "1",
           "zhuyin": "ㄐㄧㄣ",
-          "pinyin": "jin",
+          "pinyin": "jīn",
           "pinyinNumeric": "jin1",
           "officialExamples": "1.禁得起、禁受、弱不禁風2.禁止、囚禁、宵禁",
           "dictionaryPage": "103",
@@ -7576,7 +7772,7 @@
           "id": "擔-1",
           "order": "1",
           "zhuyin": "ㄉㄢ",
-          "pinyin": "dan",
+          "pinyin": "dān",
           "pinyinNumeric": "dan1",
           "officialExamples": "1.扁擔、擔心、擔水、承擔2.擔擔麵、重擔、一擔米",
           "dictionaryPage": "83",
@@ -7601,7 +7797,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1285"
             }
-          ]
+          ],
+          "meaning": "to worry about"
         },
         {
           "id": "擔-2",
@@ -7762,7 +7959,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1149"
             }
-          ]
+          ],
+          "meaning": "suitable, appropriate"
         }
       ]
     },
@@ -7816,7 +8014,7 @@
           "words": [
             {
               "text": "大陸",
-              "zhuyin": "ㄉㄚˋ  ㄌㄨˋ",
+              "zhuyin": "ㄉㄚˋ ㄌㄨˋ",
               "pinyin": "dàlù",
               "level": "第3*級",
               "partOfSpeech": "N",
@@ -7832,7 +8030,7 @@
             },
             {
               "text": "大陸",
-              "zhuyin": "ㄉㄚˋ  ㄌㄨˋ",
+              "zhuyin": "ㄉㄚˋ ㄌㄨˋ",
               "pinyin": "dàlù",
               "level": "第3*級",
               "partOfSpeech": "nan",
@@ -7846,7 +8044,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1281"
             }
-          ]
+          ],
+          "meaning": "continent, mainland"
         }
       ]
     },
@@ -7922,7 +8121,7 @@
           "id": "泡-1",
           "order": "1",
           "zhuyin": "ㄆㄠ",
-          "pinyin": "pao",
+          "pinyin": "pāo",
           "pinyinNumeric": "pao1",
           "officialExamples": "1.泡泡袖、一泡尿、眼泡兒2.泡泡糖、泡沫、泡茶、水泡",
           "dictionaryPage": "93",
@@ -7947,7 +8146,7 @@
           "words": [
             {
               "text": "泡麵",
-              "zhuyin": "ㄆㄠˋ ㄇ一ㄢˋ",
+              "zhuyin": "ㄆㄠˋ ㄇㄧㄢˋ",
               "pinyin": "pàomiàn",
               "level": "第3級",
               "partOfSpeech": "N",
@@ -7961,7 +8160,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1127"
             }
-          ]
+          ],
+          "meaning": "instant noodle"
         }
       ]
     },
@@ -8275,7 +8475,7 @@
           "id": "悶-1",
           "order": "1",
           "zhuyin": "ㄇㄣ",
-          "pinyin": "men",
+          "pinyin": "mēn",
           "pinyinNumeric": "men1",
           "officialExamples": "1.悶不吭聲、悶頭、悶聲不響、悶熱2.悶悶不樂、煩悶",
           "dictionaryPage": "77",
@@ -8323,7 +8523,7 @@
           "id": "蝦-1",
           "order": "1",
           "zhuyin": "ㄒㄧㄚ",
-          "pinyin": "xia",
+          "pinyin": "xiā",
           "pinyinNumeric": "xia1",
           "officialExamples": "1.魚蝦、蝦米2.蝦蟆（同「蛤蟆」）",
           "dictionaryPage": "117",
@@ -8398,7 +8598,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第3*級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "1500"
             }
-          ]
+          ],
+          "meaning": "pillow"
         },
         {
           "id": "枕-2",
@@ -8438,7 +8639,7 @@
           "id": "創-1",
           "order": "1",
           "zhuyin": "ㄔㄨㄤ",
-          "pinyin": "chuang",
+          "pinyin": "chuāng",
           "pinyinNumeric": "chuang1",
           "officialExamples": "1.創痕、創傷、身受重創2.開創、創舉",
           "dictionaryPage": "57",
@@ -8534,7 +8735,7 @@
           "id": "朝-1",
           "order": "1",
           "zhuyin": "ㄓㄠ",
-          "pinyin": "zhao",
+          "pinyin": "zhāo",
           "pinyinNumeric": "zhao1",
           "officialExamples": "1.朝露、朝會、朝氣蓬勃、有朝一日2.朝代、朝廷、朝覲、朝聖",
           "dictionaryPage": "87",
@@ -8774,7 +8975,7 @@
           "id": "施-1",
           "order": "1",
           "zhuyin": "ㄕ",
-          "pinyin": "shi",
+          "pinyin": "shī",
           "pinyinNumeric": "shi1",
           "officialExamples": "1.布施、施行、施捨；姓（如清代有施琅）。2.施施、「施從良人之所之。」（《孟子》）",
           "dictionaryPage": "85",
@@ -8822,7 +9023,7 @@
           "id": "骨-1",
           "order": "1",
           "zhuyin": "ㄍㄨ",
-          "pinyin": "gu",
+          "pinyin": "gū",
           "pinyinNumeric": "gu1",
           "officialExamples": "1.骨朵兒、骨碌2.骨骼、骨肉、傘骨3.骨頭（˙ㄊㄡ）",
           "dictionaryPage": "133",
@@ -8884,7 +9085,7 @@
           "id": "雅-1",
           "order": "1",
           "zhuyin": "ㄧㄚ",
-          "pinyin": "ya",
+          "pinyin": "yā",
           "pinyinNumeric": "ya1",
           "officialExamples": "1.「鴉」之本字。2.素雅、雅量、雅士、雅言、文雅",
           "dictionaryPage": "129",
@@ -8946,7 +9147,7 @@
           "id": "培-2",
           "order": "2",
           "zhuyin": "ㄆㄡˇ",
-          "pinyin": "poǔ",
+          "pinyin": "pǒu",
           "pinyinNumeric": "pou3",
           "officialExamples": "1.培養、培育、栽培2.培塿、「高培則拔。」（《呂氏春秋》）",
           "dictionaryPage": "67",
@@ -9090,7 +9291,7 @@
           "id": "塞-2",
           "order": "2",
           "zhuyin": "ㄙㄞ",
-          "pinyin": "sai",
+          "pinyin": "sāi",
           "pinyinNumeric": "sai1",
           "officialExamples": "1.閉塞、推諉塞責、充塞、阻塞、塞擦音2.瓶塞、活塞、塞車",
           "dictionaryPage": "67",
@@ -9124,7 +9325,7 @@
           "id": "噴-1",
           "order": "1",
           "zhuyin": "ㄆㄣ",
-          "pinyin": "pen",
+          "pinyin": "pēn",
           "pinyinNumeric": "pen1",
           "officialExamples": "1.噴嚏、噴泉、噴水、嚏噴、香噴噴2.噴鼻、噴香",
           "dictionaryPage": "65",
@@ -9282,7 +9483,7 @@
           "id": "某-2",
           "order": "2",
           "zhuyin": "ㄇㄡˇ",
-          "pinyin": "moǔ",
+          "pinyin": "mǒu",
           "pinyinNumeric": "mou3",
           "officialExamples": "1.「梅」之古字。2.某甲、某些事物、某人",
           "dictionaryPage": "87",
@@ -9422,7 +9623,8 @@
               "notes": "詞語注音可對應本列教育部讀音；TBCL 詞彙級別為 第2級，可作該字音的教學詞例，依學習者級別安排。",
               "sourceRow": "612"
             }
-          ]
+          ],
+          "meaning": "plan, project"
         }
       ]
     },
@@ -9448,7 +9650,7 @@
           "id": "估-1",
           "order": "1",
           "zhuyin": "ㄍㄨ",
-          "pinyin": "gu",
+          "pinyin": "gū",
           "pinyinNumeric": "gu1",
           "officialExamples": "1.估計、估價、估算2.估衣鋪",
           "dictionaryPage": "51",
@@ -9510,7 +9712,7 @@
           "id": "委-2",
           "order": "2",
           "zhuyin": "ㄨㄟ",
-          "pinyin": "wei",
+          "pinyin": "wēi",
           "pinyinNumeric": "wei1",
           "officialExamples": "1.委託、委曲求全、委員、原委ˊ2.委蛇（丨）",
           "dictionaryPage": "69",
@@ -9688,7 +9890,7 @@
           "id": "鋼-1",
           "order": "1",
           "zhuyin": "ㄍㄤ",
-          "pinyin": "gang",
+          "pinyin": "gāng",
           "pinyinNumeric": "gang1",
           "officialExamples": "1.不鏽鋼、鋼筆、鋼鐵廠2.「這刀鈍了，得鋼一鋼。」",
           "dictionaryPage": "127",
@@ -9976,7 +10178,7 @@
           "id": "喪-1",
           "order": "1",
           "zhuyin": "ㄙㄤ",
-          "pinyin": "sang",
+          "pinyin": "sāng",
           "pinyinNumeric": "sang1",
           "officialExamples": "1.奔喪、婚喪喜慶、喪服2.沮喪、喪失、喪亡",
           "dictionaryPage": "63",
@@ -10168,7 +10370,7 @@
           "id": "槍-1",
           "order": "1",
           "zhuyin": "ㄑㄧㄤ",
-          "pinyin": "qiang",
+          "pinyin": "qiāng",
           "pinyinNumeric": "qiang1",
           "officialExamples": "1.標槍、槍林彈雨、煙槍2.欃槍（彗星名）",
           "dictionaryPage": "89",
@@ -10182,7 +10384,7 @@
           "id": "槍-2",
           "order": "2",
           "zhuyin": "ㄔㄥ（限讀）",
-          "pinyin": "cheng",
+          "pinyin": "chēng",
           "pinyinNumeric": "cheng1",
           "officialExamples": "1.標槍、槍林彈雨、煙槍2.欃槍（彗星名）",
           "dictionaryPage": "89",
@@ -10408,7 +10610,7 @@
           "id": "鉛-1",
           "order": "1",
           "zhuyin": "ㄑㄧㄢ",
-          "pinyin": "qian",
+          "pinyin": "qiān",
           "pinyinNumeric": "qian1",
           "officialExamples": "1.鉛筆、鉛球；化學元素。2.鉛山（地名）、「越月踰時，則必反鉛過故鄉。」（《荀子》）",
           "dictionaryPage": "127",
@@ -10518,7 +10720,7 @@
           "id": "縱-1",
           "order": "1",
           "zhuyin": "ㄗㄨㄥ",
-          "pinyin": "zong",
+          "pinyin": "zōng",
           "pinyinNumeric": "zong1",
           "officialExamples": "1.縱隊、縱谷、縱貫鐵路、縱橫2.放縱、縱聲大笑、縱然",
           "dictionaryPage": "107",
@@ -10566,7 +10768,7 @@
           "id": "炮-1",
           "order": "1",
           "zhuyin": "ㄅㄠ",
-          "pinyin": "bao",
+          "pinyin": "bāo",
           "pinyinNumeric": "bao1",
           "officialExamples": "1.炮炒雞丁、炮羊肚ˋ2.炮煉、炮烙（ㄌㄨㄛ）、如法炮製3.鞭炮、炮彈、炮竹",
           "dictionaryPage": "97",
@@ -10628,7 +10830,7 @@
           "id": "溜-1",
           "order": "1",
           "zhuyin": "ㄌㄧㄡ",
-          "pinyin": "liu",
+          "pinyin": "liū",
           "pinyinNumeric": "liu1",
           "officialExamples": "1.溜冰、溜課、順口溜、醋溜白菜、酸溜溜2.一溜煙、簷溜、「他的英文說得很溜！」",
           "dictionaryPage": "95",
@@ -10690,7 +10892,7 @@
           "id": "仇-2",
           "order": "2",
           "zhuyin": "ㄔㄡˊ",
-          "pinyin": "choú",
+          "pinyin": "chóu",
           "pinyinNumeric": "chou2",
           "officialExamples": "1.姓（如明代有仇英）。2.仇敵、仇視、深仇大恨",
           "dictionaryPage": "51",
@@ -10772,7 +10974,7 @@
           "id": "粥-1",
           "order": "1",
           "zhuyin": "ㄓㄡ",
-          "pinyin": "zhou",
+          "pinyin": "zhōu",
           "pinyinNumeric": "zhou1",
           "officialExamples": "1.小米粥、粥湯ˋ2.葷粥（ㄒㄩㄣㄩ，民族名）；「鬻」之異體字。3.粥粥",
           "dictionaryPage": "105",
@@ -10848,7 +11050,7 @@
           "id": "勒-2",
           "order": "2",
           "zhuyin": "ㄌㄟ",
-          "pinyin": "lei",
+          "pinyin": "lēi",
           "pinyinNumeric": "lei1",
           "officialExamples": "1.勒馬、勒令、勒石、勒索2.勒緊、勒死",
           "dictionaryPage": "57",
@@ -10930,7 +11132,7 @@
           "id": "龜-1",
           "order": "1",
           "zhuyin": "ㄍㄨㄟ",
-          "pinyin": "gui",
+          "pinyin": "guī",
           "pinyinNumeric": "gui1",
           "officialExamples": "1.龜貝、龜殼花、烏龜2.龜裂、「宋人有善為不龜手之藥者。」（《莊子》）ˊ丨3.龜茲（ㄑㄡㄘ，古國名）",
           "dictionaryPage": "135",
@@ -10944,7 +11146,7 @@
           "id": "龜-2",
           "order": "2",
           "zhuyin": "ㄐㄩㄣ",
-          "pinyin": "jun",
+          "pinyin": "jūn",
           "pinyinNumeric": "jun1",
           "officialExamples": "1.龜貝、龜殼花、烏龜2.龜裂、「宋人有善為不龜手之藥者。」（《莊子》）ˊ丨3.龜茲（ㄑㄡㄘ，古國名）",
           "dictionaryPage": "135",
@@ -10958,7 +11160,7 @@
           "id": "龜-3",
           "order": "3",
           "zhuyin": "ㄑㄧㄡ（限讀）",
-          "pinyin": "qiu",
+          "pinyin": "qiū",
           "pinyinNumeric": "qiu1",
           "officialExamples": "1.龜貝、龜殼花、烏龜2.龜裂、「宋人有善為不龜手之藥者。」（《莊子》）ˊ丨3.龜茲（ㄑㄡㄘ，古國名）",
           "dictionaryPage": "135",
@@ -10992,7 +11194,7 @@
           "id": "撒-1",
           "order": "1",
           "zhuyin": "ㄙㄚ",
-          "pinyin": "sa",
+          "pinyin": "sā",
           "pinyinNumeric": "sa1",
           "officialExamples": "1.撒旦、撒謊、撒嬌、撒手、撒野、撒網2.撒落、撒種",
           "dictionaryPage": "83",
@@ -11040,7 +11242,7 @@
           "id": "占-1",
           "order": "1",
           "zhuyin": "ㄓㄢ",
-          "pinyin": "zhan",
+          "pinyin": "zhān",
           "pinyinNumeric": "zhan1",
           "officialExamples": "1.占卜、占夢、占星2.占領、占據、占有",
           "dictionaryPage": "59",
@@ -11246,7 +11448,7 @@
           "id": "氏-2",
           "order": "2",
           "zhuyin": "ㄓ（限讀）",
-          "pinyin": "zhi",
+          "pinyin": "zhī",
           "pinyinNumeric": "zhi1",
           "officialExamples": "1.伏羲氏、姓氏、和氏壁2.月氏",
           "dictionaryPage": "91",
@@ -11328,7 +11530,7 @@
           "id": "揭-1",
           "order": "1",
           "zhuyin": "ㄐㄧㄝ",
-          "pinyin": "jie",
+          "pinyin": "jiē",
           "pinyinNumeric": "jie1",
           "officialExamples": "1.揭幕、揭發、揭露、揭竿而起、揭櫫、揭穿2.「深則厲，淺則揭。」（《詩經》）",
           "dictionaryPage": "81",
@@ -11424,7 +11626,7 @@
           "id": "釘-1",
           "order": "1",
           "zhuyin": "ㄉㄧㄥ",
-          "pinyin": "ding",
+          "pinyin": "dīng",
           "pinyinNumeric": "ding1",
           "officialExamples": "1.補釘、鐵釘2.釘門牌、釘扣子、釘書機",
           "dictionaryPage": "127",
@@ -11472,7 +11674,7 @@
           "id": "掙-1",
           "order": "1",
           "zhuyin": "ㄓㄥ",
-          "pinyin": "zheng",
+          "pinyin": "zhēng",
           "pinyinNumeric": "zheng1",
           "officialExamples": "1.掙面子、掙脫、掙扎2.掙命、掙錢",
           "dictionaryPage": "81",
@@ -11616,7 +11818,7 @@
           "id": "倡-1",
           "order": "1",
           "zhuyin": "ㄔㄤ",
-          "pinyin": "chang",
+          "pinyin": "chāng",
           "pinyinNumeric": "chang1",
           "officialExamples": "1.倡條、倡優2.提倡、倡議",
           "dictionaryPage": "53",
@@ -11664,7 +11866,7 @@
           "id": "煞-1",
           "order": "1",
           "zhuyin": "ㄕㄚ",
-          "pinyin": "sha",
+          "pinyin": "shā",
           "pinyinNumeric": "sha1",
           "officialExamples": "1.煞車、煞尾2.凶神惡煞、凶煞、煞費苦心、煞有介事",
           "dictionaryPage": "97",
@@ -11712,7 +11914,7 @@
           "id": "啞-1",
           "order": "1",
           "zhuyin": "ㄧㄚ",
-          "pinyin": "ya",
+          "pinyin": "yā",
           "pinyinNumeric": "ya1",
           "officialExamples": "1.啞啞、嘔啞2.啞巴、啞鈴、啞口無言、啞然失笑、瘖啞",
           "dictionaryPage": "63",
@@ -11904,7 +12106,7 @@
           "id": "叨-1",
           "order": "1",
           "zhuyin": "ㄉㄠ",
-          "pinyin": "dao",
+          "pinyin": "dāo",
           "pinyinNumeric": "dao1",
           "officialExamples": "1.叨念、嘮叨、絮絮叨叨2.叨教、叨擾",
           "dictionaryPage": "59",
@@ -11918,7 +12120,7 @@
           "id": "叨-2",
           "order": "2",
           "zhuyin": "ㄊㄠ",
-          "pinyin": "tao",
+          "pinyin": "tāo",
           "pinyinNumeric": "tao1",
           "officialExamples": "1.叨念、嘮叨、絮絮叨叨2.叨教、叨擾",
           "dictionaryPage": "59",
@@ -11966,7 +12168,7 @@
           "id": "磅-2",
           "order": "2",
           "zhuyin": "ㄆㄤ",
-          "pinyin": "pang",
+          "pinyin": "pāng",
           "pinyinNumeric": "pang1",
           "officialExamples": "1.磅秤、兩磅肉、過磅2.磅礡",
           "dictionaryPage": "103",
@@ -12000,7 +12202,7 @@
           "id": "昆-1",
           "order": "1",
           "zhuyin": "ㄎㄨㄣ",
-          "pinyin": "kun",
+          "pinyin": "kūn",
           "pinyinNumeric": "kun1",
           "officialExamples": "1.昆仲、昆蟲ˊˊ2.昆邪（ㄏㄨㄣ丨ㄝ，匈奴部落名）",
           "dictionaryPage": "85",
@@ -12144,7 +12346,7 @@
           "id": "鮭-1",
           "order": "1",
           "zhuyin": "ㄍㄨㄟ",
-          "pinyin": "gui",
+          "pinyin": "guī",
           "pinyinNumeric": "gui1",
           "officialExamples": "1.鮭魚2.「粗餐豈復須鮭菜。」（宋．陸游〈北窗即事〉詩）",
           "dictionaryPage": "133",
@@ -12192,7 +12394,7 @@
           "id": "呵-1",
           "order": "1",
           "zhuyin": "ㄏㄜ",
-          "pinyin": "he",
+          "pinyin": "hē",
           "pinyinNumeric": "he1",
           "officialExamples": "1.呵護、呵欠、笑呵呵2.「呵！這麼多錢！」",
           "dictionaryPage": "61",
@@ -12206,7 +12408,7 @@
           "id": "呵-2",
           "order": "2",
           "zhuyin": "ㄛ",
-          "pinyin": "o",
+          "pinyin": "ō",
           "pinyinNumeric": "o1",
           "officialExamples": "1.呵護、呵欠、笑呵呵2.「呵！這麼多錢！」",
           "dictionaryPage": "61",
@@ -12240,7 +12442,7 @@
           "id": "扛-1",
           "order": "1",
           "zhuyin": "ㄍㄤ",
-          "pinyin": "gang",
+          "pinyin": "gāng",
           "pinyinNumeric": "gang1",
           "officialExamples": "1.扛鼎、扛桌子2.扛槍、扛責任",
           "dictionaryPage": "79",
@@ -12288,7 +12490,7 @@
           "id": "崗-1",
           "order": "1",
           "zhuyin": "ㄍㄤ",
-          "pinyin": "gang",
+          "pinyin": "gāng",
           "pinyinNumeric": "gang1",
           "officialExamples": "1.復興崗（地名）、山崗（同「山岡」）2.崗哨、崗位、站崗",
           "dictionaryPage": "73",
@@ -12350,7 +12552,7 @@
           "id": "釐-2",
           "order": "2",
           "zhuyin": "ㄒㄧ",
-          "pinyin": "xi",
+          "pinyin": "xī",
           "pinyinNumeric": "xi1",
           "officialExamples": "1.公釐、釐清、「釐爾圭瓚。」（《詩經》）2.祝釐、春釐",
           "dictionaryPage": "127",
@@ -12384,7 +12586,7 @@
           "id": "繃-1",
           "order": "1",
           "zhuyin": "ㄅㄥ",
-          "pinyin": "beng",
+          "pinyin": "bēng",
           "pinyinNumeric": "beng1",
           "officialExamples": "1.繃帶、繃緊2.繃不住、繃著臉3.繃裂、繃鼓子",
           "dictionaryPage": "107",
@@ -12542,7 +12744,7 @@
           "id": "殷-1",
           "order": "1",
           "zhuyin": "ㄧㄣ",
-          "pinyin": "yin",
+          "pinyin": "yīn",
           "pinyinNumeric": "yin1",
           "officialExamples": "1.殷鑑不遠、殷切、殷勤、殷實、殷商；姓（如唐代有殷令名）。2.殷天動地、「殷，雷聲。」（《集韻》）3.殷紅",
           "dictionaryPage": "91",
@@ -12570,7 +12772,7 @@
           "id": "殷-3",
           "order": "3",
           "zhuyin": "ㄧㄢ（限讀）",
-          "pinyin": "yan",
+          "pinyin": "yān",
           "pinyinNumeric": "yan1",
           "officialExamples": "1.殷鑑不遠、殷切、殷勤、殷實、殷商；姓（如唐代有殷令名）。2.殷天動地、「殷，雷聲。」（《集韻》）3.殷紅",
           "dictionaryPage": "91",
@@ -12700,7 +12902,7 @@
           "id": "嘔-1",
           "order": "1",
           "zhuyin": "ㄡ",
-          "pinyin": "ou",
+          "pinyin": "ōu",
           "pinyinNumeric": "ou1",
           "officialExamples": "1.嘔歌、嘔啞2.嘔吐、嘔心瀝血3.嘔氣、「存心嘔我！」",
           "dictionaryPage": "65",
@@ -12714,7 +12916,7 @@
           "id": "嘔-2",
           "order": "2",
           "zhuyin": "ㄡˇ",
-          "pinyin": "oǔ",
+          "pinyin": "ǒu",
           "pinyinNumeric": "ou3",
           "officialExamples": "1.嘔歌、嘔啞2.嘔吐、嘔心瀝血3.嘔氣、「存心嘔我！」",
           "dictionaryPage": "65",
@@ -12728,7 +12930,7 @@
           "id": "嘔-3",
           "order": "3",
           "zhuyin": "ㄡˋ",
-          "pinyin": "où",
+          "pinyin": "òu",
           "pinyinNumeric": "ou4",
           "officialExamples": "1.嘔歌、嘔啞2.嘔吐、嘔心瀝血3.嘔氣、「存心嘔我！」",
           "dictionaryPage": "65",
@@ -12810,7 +13012,7 @@
           "id": "咎-1",
           "order": "1",
           "zhuyin": "ㄍㄠ",
-          "pinyin": "gao",
+          "pinyin": "gāo",
           "pinyinNumeric": "gao1",
           "officialExamples": "1.咎陶（人名）2.既往不咎、咎由自取、引咎辭職",
           "dictionaryPage": "61",
@@ -12858,7 +13060,7 @@
           "id": "扒-1",
           "order": "1",
           "zhuyin": "ㄅㄚ",
-          "pinyin": "ba",
+          "pinyin": "bā",
           "pinyinNumeric": "ba1",
           "officialExamples": "1.扒著欄杆、扒住、扒衣服2.扒手、豬扒、手扒雞",
           "dictionaryPage": "79",
@@ -13002,7 +13204,7 @@
           "id": "嘩-1",
           "order": "1",
           "zhuyin": "ㄏㄨㄚ",
-          "pinyin": "hua",
+          "pinyin": "huā",
           "pinyinNumeric": "hua1",
           "officialExamples": "1.嘩啦2.「譁」之異體字。",
           "dictionaryPage": "65",
@@ -13050,7 +13252,7 @@
           "id": "矇-1",
           "order": "1",
           "zhuyin": "ㄇㄥ",
-          "pinyin": "meng",
+          "pinyin": "mēng",
           "pinyinNumeric": "meng1",
           "officialExamples": "1.矇騙、「我能得獎是矇上的。」2.矇昧、矇矓、矇聵",
           "dictionaryPage": "103",
@@ -13098,7 +13300,7 @@
           "id": "嘍-1",
           "order": "1",
           "zhuyin": "ㄌㄡˊ",
-          "pinyin": "loú",
+          "pinyin": "lóu",
           "pinyinNumeric": "lou2",
           "officialExamples": "1.捅嘍子、嘍囉2.「放學嘍！」",
           "dictionaryPage": "65",
@@ -13126,158 +13328,6 @@
     }
   ],
   "unmatchedWords": [
-    {
-      "character": "不",
-      "text": "不必",
-      "zhuyin": "ㄅㄨˊ ㄅㄧˋ",
-      "pinyin": "búbì",
-      "level": "第3級",
-      "partOfSpeech": "Adv",
-      "gloss": "need not, not have to, not necessary",
-      "meaning": "",
-      "usage": "",
-      "sentence": "現在可以上網買東西，不必出門。我都準備好了，你不必擔心。",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「不必」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "979",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
-    {
-      "character": "不",
-      "text": "不用",
-      "zhuyin": "ㄅㄨˊ ㄩㄥˋ",
-      "pinyin": "búyòng",
-      "level": "第3級",
-      "partOfSpeech": "Adv",
-      "gloss": "need not, not have to, not necessary",
-      "meaning": "",
-      "usage": "",
-      "sentence": "我今天買了很多水果，多吃一點，不用客氣。",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「不用」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "981",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
-    {
-      "character": "不",
-      "text": "不但",
-      "zhuyin": "ㄅㄨˊ ㄉㄢˋ",
-      "pinyin": "búdàn",
-      "level": "第3級",
-      "partOfSpeech": "Conj",
-      "gloss": "not only",
-      "meaning": "不只。",
-      "usage": "不但……，而且……;不但……，還……;不但……，也……",
-      "sentence": "他不但會說英文，還會說德文。;;",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「不但」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "980",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
-    {
-      "character": "不",
-      "text": "不見了",
-      "zhuyin": "ㄅㄨˊ ㄐㄧㄢˋ ˙ㄌㄜ",
-      "pinyin": "bùjiànle",
-      "level": "第2*級",
-      "partOfSpeech": "詞組",
-      "gloss": "missing",
-      "meaning": "不知道東西在哪裡。",
-      "usage": "",
-      "sentence": "我的皮包不見了，怎麼辦？",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「不見了」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "774",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
-    {
-      "character": "不",
-      "text": "不客氣",
-      "zhuyin": "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ",
-      "pinyin": "búkèqì",
-      "level": "第2*級",
-      "partOfSpeech": "Phrase",
-      "gloss": "you're welcome, don't mention it",
-      "meaning": "別人說謝謝的時候，你會說的話。",
-      "usage": "",
-      "sentence": "A：「謝謝你的幫忙。」B：「不客氣。」",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「不客氣」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "775",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
-    {
-      "character": "不",
-      "text": "不過",
-      "zhuyin": "ㄅㄨˊ ㄍㄨㄛˋ",
-      "pinyin": "búguò",
-      "level": "第2級",
-      "partOfSpeech": "Conj",
-      "gloss": "but, however",
-      "meaning": "但是。",
-      "usage": "",
-      "sentence": "雖然來台灣學中文很辛苦，不過也認識了很多外國朋友。",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「不過」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "554",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
-    {
-      "character": "不",
-      "text": "不錯",
-      "zhuyin": "ㄅㄨˊ ㄘㄨㄛˋ",
-      "pinyin": "búcuò",
-      "level": "第1*級",
-      "partOfSpeech": "Vs",
-      "gloss": "not bad, pretty good",
-      "meaning": "很好的。",
-      "usage": "",
-      "sentence": "你的中文說得不錯。今天天氣不錯。",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「不錯」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "279",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
-    {
-      "character": "車",
-      "text": "停車場",
-      "zhuyin": "ㄊㄧㄥˊㄔㄜ ㄔㄤˇ",
-      "pinyin": "tíngchēchǎng",
-      "level": "第3級",
-      "partOfSpeech": "N",
-      "gloss": "parking lot",
-      "meaning": "停車的地方。",
-      "usage": "一座停車場",
-      "sentence": "我把車子停在附近的停車場。",
-      "source": "TBCL 基礎詞彙表",
-      "readingMatchStatus": "待人工核對｜詞語標音未能直接對應教育部讀音",
-      "contentStatus": "待人工核對",
-      "notes": "TBCL 詞語「停車場」的標音與教育部本字音未能直接對應，可能涉及變調等情況；核對前不作納入或排除定案。",
-      "sourceRow": "1168",
-      "targetZhuyin": "",
-      "targetPinyin": ""
-    },
     {
       "character": "兒",
       "text": "一塊兒",
@@ -13544,5 +13594,97 @@
       "targetZhuyin": "",
       "targetPinyin": ""
     }
-  ]
+  ],
+  "demoWordOverrides": {
+    "好|好像": {
+      "pinyin": "hǎoxiàng",
+      "zhuyin": "ㄏㄠˇ ㄒㄧㄤˋ",
+      "level": "第2級",
+      "gloss": "to seem"
+    },
+    "好|最好": {
+      "pinyin": "zuìhǎo",
+      "zhuyin": "ㄗㄨㄟˋ ㄏㄠˇ",
+      "level": "第3級",
+      "gloss": "best"
+    },
+    "好|愛好": {
+      "pinyin": "àihào",
+      "zhuyin": "ㄞˋ ㄏㄠˋ",
+      "level": "第4級",
+      "gloss": "an interest; to enjoy"
+    },
+    "好|好奇": {
+      "pinyin": "hàoqí",
+      "zhuyin": "ㄏㄠˋ ㄑㄧˊ",
+      "level": "第4級",
+      "gloss": "curious"
+    },
+    "好|好學": {
+      "pinyin": "hàoxué",
+      "zhuyin": "ㄏㄠˋ ㄒㄩㄝˊ",
+      "level": "第4*級",
+      "gloss": "eager to learn"
+    },
+    "樂|快樂": {
+      "pinyin": "kuàilè",
+      "zhuyin": "ㄎㄨㄞˋ ㄌㄜˋ",
+      "level": "第1*級",
+      "gloss": "happy"
+    },
+    "樂|可樂": {
+      "pinyin": "kělè",
+      "zhuyin": "ㄎㄜˇ ㄌㄜˋ",
+      "level": "第2*級",
+      "gloss": "cola"
+    },
+    "樂|樂觀": {
+      "pinyin": "lèguān",
+      "zhuyin": "ㄌㄜˋ ㄍㄨㄢ",
+      "level": "第4*級",
+      "gloss": "optimistic"
+    },
+    "樂|音樂": {
+      "pinyin": "yīnyuè",
+      "zhuyin": "ㄧㄣ ㄩㄝˋ",
+      "level": "第2級",
+      "gloss": "music"
+    },
+    "樂|音樂家": {
+      "pinyin": "yīnyuèjiā",
+      "zhuyin": "ㄧㄣ ㄩㄝˋ ㄐㄧㄚ",
+      "level": "第4*級",
+      "gloss": "musician"
+    },
+    "樂|樂團": {
+      "pinyin": "yuètuán",
+      "zhuyin": "ㄩㄝˋ ㄊㄨㄢˊ",
+      "level": "第4*級",
+      "gloss": "musical ensemble"
+    },
+    "行|銀行": {
+      "pinyin": "yínháng",
+      "zhuyin": "ㄧㄣˊ ㄏㄤˊ",
+      "level": "第2級",
+      "gloss": "bank"
+    },
+    "行|旅行": {
+      "pinyin": "lǚxíng",
+      "zhuyin": "ㄌㄩˇ ㄒㄧㄥˊ",
+      "level": "第2級",
+      "gloss": "to travel"
+    },
+    "行|行李": {
+      "pinyin": "xínglǐ",
+      "zhuyin": "ㄒㄧㄥˊ ㄌㄧˇ",
+      "level": "第3級",
+      "gloss": "luggage"
+    },
+    "行|流行": {
+      "pinyin": "liúxíng",
+      "zhuyin": "ㄌㄧㄡˊ ㄒㄧㄥˊ",
+      "level": "第3級",
+      "gloss": "popular"
+    }
+  }
 }
