@@ -63,6 +63,8 @@ try{
  const p=createPlayer({onError:e=>errors.push(e),onStarted:key=>started.push(key)});await p.play({key:'reading:hao-3',text:'好',kind:'character'});assert.equal(played[0],'./audio/2727.mp3');p.stop();
  await p.play({key:'word:hao-4:好奇',text:'好奇',kind:'word'},'slow');assert.equal(spoken[0].lang,'zh-TW');assert.equal(spoken[0].voice.name,'Taiwan');assert.equal(spoken[0].text,'好奇');assert.equal(spoken[0].rate,.65);p.stop();
  await p.play({key:'reading:missing',text:'好',kind:'character'});assert.equal(spoken.length,1);assert(errors.some(e=>e.includes('recording')));
+ // A reading alone is spoken through its same-sound single-reading stand-in, not the example word (覺 jiào → 較).
+ p.stop();await p.play({key:'reading:jue-jiao',text:'覺',kind:'character',cue:{text:'睡覺'},soundAlike:'較'});assert.equal(spoken.at(-1).text,'較');p.stop();
  globalThis.speechSynthesis={getVoices:()=>[{lang:'zh-CN'}],cancel(){},speak(){throw Error('Must not use an unapproved locale');},addEventListener(_,fn){queueMicrotask(fn);},removeEventListener(){}};
  const p2=createPlayer({onError:e=>errors.push(e)});await p2.play({key:'sentence:test',text:'但是，她自己快樂嗎？',kind:'sentence'});assert(errors.some(e=>e.includes('No Taiwan Mandarin voice')));
  let resolvers=[];globalThis.fetch=()=>new Promise(r=>{resolvers.push(r);});const p3=createPlayer({onError:e=>errors.push(e)}),pending=p3.play({key:'reading:hao-3',text:'好',kind:'character'});p3.stop();for(const resolve of resolvers)resolve({ok:true,json:async()=>({entries:{'reading:hao-3':{src:'./audio/2727.mp3'}}})});await pending;assert.equal(played.length,1);

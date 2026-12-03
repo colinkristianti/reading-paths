@@ -7,6 +7,7 @@ import{QUESTION_BANK}from'./question-bank.mjs';
 import{evaluateDraft,recordDraft,draftSummary,latestDraftMistakes,recordStartingCheck}from'./question-engine.mjs';
 import{draftQuestionMarkup}from'./draft-views.mjs';
 import{TBCL_HANZI}from'./tbcl-hanzi-order.mjs';
+import{SOUND_ALIKES}from'./sound-alikes.mjs';
 const BANK_GROUPS=[...QUESTION_BANK.fullBank,...QUESTION_BANK.worksheetRevisions];
 let bank='office',bankLevel='all',bankSearch='',bankMissed=false;
 
@@ -44,7 +45,8 @@ const pct=n=>n===null?'—':`${Math.round(n)}%`;
 function go(path){player.stop();if(location.hash===`#/${path}`)render();else location.hash=`/${path}`;}
 function nextAvailable(){const resume=C.find(c=>c.id===state.resume?.characterId);if(resume&&(mode()==='explore'||unlocked(state,resume.level))&&!state.lessons[resume.id]?.passed&&(state.resume.index<slidesFor(resume).length||questions(resume.id).length))return resume;return C.find(c=>c.level===state.start&&(mode()==='explore'||unlocked(state,c.level))&&(questions(c.id).length?!state.lessons[c.id]?.passed:!state.viewed?.[c.id]))||C.find(c=>(mode()==='explore'||unlocked(state,c.level))&&(questions(c.id).length?!state.lessons[c.id]?.passed:!state.viewed?.[c.id]))||C.find(c=>mode()==='explore'||unlocked(state,c.level))||C[0];}
 function playButton(item,label){audioItems.set(item.key,item);return`<button class="listen" data-audio="${esc(item.key)}" aria-label="Play ${esc(label||item.text)} in Taiwan Mandarin" aria-pressed="false">${icon('play')}<span>${label?`Listen to ${esc(label)}`:'Listen'}</span></button>`;}
-const readingAudio=(c,r)=>{const cue=r.words.find(w=>w.text.length>1);return playButton({key:`reading:${r.id}`,text:c.char,kind:'character',cue},cue?.text||`${c.char}, ${r.pinyin}`)+`<small class="audio-cue">${cue?`Example word: <span lang="zh-Hant">${esc(cue.text)}</span>`:'Clean recording pending'}</small>`;};
+// The reading alone when a same-sound stand-in exists (覺 jiào → 較); otherwise its example word.
+const readingAudio=(c,r)=>{const cue=r.words.find(w=>w.text.length>1),alike=SOUND_ALIKES[r.id];return playButton({key:`reading:${r.id}`,text:c.char,kind:'character',cue,soundAlike:alike},alike?`${c.char} ${r.pinyin}`:cue?.text||`${c.char}, ${r.pinyin}`)+`<small class="audio-cue">${alike?`The sound ${esc(r.pinyin)} alone${cue?` · Example word: <span lang="zh-Hant">${esc(cue.text)}</span>`:''}`:cue?`Example word: <span lang="zh-Hant">${esc(cue.text)}</span>`:'Clean recording pending'}</small>`;};
 const wordAudio=(r,w)=>playButton({key:`word:${r.id}:${w.text}`,text:w.text,kind:'word'},w.text);
 const sentenceAudio=s=>playButton({key:`sentence:${s.source.textId}:${s.target}`,text:s.text,kind:'sentence'},'this sentence');
 
