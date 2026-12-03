@@ -86,3 +86,6 @@
 .suggested-tag{display:block;margin-bottom:.15rem;color:#b5533a;font-weight:700}
 @media(prefers-reduced-motion:reduce){.word-card.flipped,.word-chip,.word-card-listen,.example-en{animation:none!important}}
 .example-actions .listen{margin:0}
+/* Hint: show the character large, in the same grid as the writing pad, so it can be copied stroke by stroke */
+.writing-reveal .writing-model{display:grid;place-items:center;width:min(78vw,260px);aspect-ratio:1/1;margin:1rem auto .4rem;border:1px solid #a9c0b4;border-radius:14px;background-color:#fff;background-image:linear-gradient(#e3ece6,#e3ece6),linear-gradient(#e3ece6,#e3ece6);background-size:100% 1px,1px 100%;background-position:center;background-repeat:no-repeat;font-family:'Noto Serif TC',serif;font-size:min(56vw,190px);line-height:1;color:var(--ink);animation:card-in .3s both}
+@media(prefers-reduced-motion:reduce){.writing-reveal .writing-model{animation:none}}
