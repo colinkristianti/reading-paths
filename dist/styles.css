@@ -89,3 +89,10 @@
 /* Hint: show the character large, in the same grid as the writing pad, so it can be copied stroke by stroke */
 .writing-reveal .writing-model{display:grid;place-items:center;width:min(78vw,260px);aspect-ratio:1/1;margin:1rem auto .4rem;border:1px solid #a9c0b4;border-radius:14px;background-color:#fff;background-image:linear-gradient(#e3ece6,#e3ece6),linear-gradient(#e3ece6,#e3ece6);background-size:100% 1px,1px 100%;background-position:center;background-repeat:no-repeat;font-family:'Noto Serif TC',serif;font-size:min(56vw,190px);line-height:1;color:var(--ink);animation:card-in .3s both}
 @media(prefers-reduced-motion:reduce){.writing-reveal .writing-model{animation:none}}
+/* Topic page: characters grouped by level (2026-12-03) */
+.level-group{margin:1.6rem 0 1rem;scroll-margin-top:4.5rem}
+.level-group .section-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem}
+.level-group .suggested-tag{display:inline-block;margin:0;font-size:.8rem}
+.reading-level{font-weight:700;color:#244b51}
+.draft-instruction{font-size:1.25rem;line-height:1.35;margin:.2rem 0 .8rem}
+.draft-prompt mark{background:#fde7a8;color:inherit;border-radius:.2em;padding:0 .12em}

@@ -29,16 +29,19 @@ const leSlides=slidesFor(CHARACTERS.find(c=>c.id==='le'));
 assert(leSlides.find(s=>s.kind==='intro'));assert.equal(leSlides.filter(s=>s.kind==='sort').length,1);assert.equal(leSlides.find(s=>s.kind==='sort').pairs.length,4);
 // One chosen reading: up to four words, each taught card → example sentence(s) → meaning check.
 const levelRank=l=>['1','1*','2','2*','3','3*','4','4*','5','6','7'].indexOf(l);
-let guidedReadings=0,guidedExamples=0;
+let guidedReadings=0,guidedExamples=0,guidedChecks=0;
 for(const c of CATALOG_CHARACTERS)for(const r of c.readings){
  const words=r.words.filter(w=>w.text.length>1),slides=slidesFor(c,r.id,{wordLevel:'1*'}),picked=practiceWords(r,{wordLevel:'1*',limit:4});
  assert.equal(slides.filter(s=>s.kind==='word-card').length,Math.min(4,words.length));
  assert.deepEqual(slides.filter(s=>s.kind==='word-card').map(s=>s.word.text),picked.map(w=>w.text));
  // Words at or below the learner's vocabulary level come first.
  const easy=words.filter(w=>levelRank(w.level)<=levelRank('1*')).length;assert(picked.slice(0,Math.min(easy,4)).every(w=>levelRank(w.level)<=levelRank('1*')));
- for(const[i,s]of slides.entries()){if(s.kind!=='word-card')continue;let j=i+1;while(slides[j]?.kind==='word-sentence'){assert.equal(slides[j].word,s.word);for(const line of slides[j].example.lines)assert(line.zh&&line.pinyin&&line.zhuyin&&line.en,'annotated example: '+line.zh);guidedExamples++;j++;}assert.equal(slides[j].kind,'word');assert.equal(slides[j].word,s.word);}
+ for(const[i,s]of slides.entries()){if(s.kind!=='word-card')continue;let j=i+1;while(slides[j]?.kind==='word-sentence'){assert.equal(slides[j].word,s.word);for(const line of slides[j].example.lines)assert(line.zh&&line.pinyin&&line.zhuyin&&line.en,'annotated example: '+line.zh);guidedExamples++;j++;}
+  // The meaning check follows when the word has English and there is another English option to choose from.
+  if(slides[j]?.kind==='word'){assert.equal(slides[j].word,s.word);assert(s.word.gloss&&s.word.gloss!=='Meaning under review');guidedChecks++;}}
  assert.equal(new Set(slides.map(s=>s.id)).size,slides.length);if(words.length)guidedReadings++;}
-assert(guidedReadings>=60);assert(guidedExamples>=150);
+// 2026-12-03: only 核心教學 readings of 168 characters are taught; unannotated 2026 examples wait for the 例句 Sheet.
+assert(guidedReadings>=300);assert(guidedExamples>=100);assert(guidedChecks>=140);
 assert.equal(followingCharacter(CHARACTERS,'hao',fresh(),'guided',unlocked).id,'kan');
 assert.equal(followingCharacter(CHARACTERS,'kan',fresh(),'guided',unlocked),null);
 assert.equal(followingCharacter(CHARACTERS,'kan',fresh(),'explore',unlocked).id,'le');
@@ -60,6 +63,8 @@ try{
  const p=createPlayer({onError:e=>errors.push(e),onStarted:key=>started.push(key)});await p.play({key:'reading:hao-3',text:'好',kind:'character'});assert.equal(played[0],'./audio/2727.mp3');p.stop();
  await p.play({key:'word:hao-4:好奇',text:'好奇',kind:'word'},'slow');assert.equal(spoken[0].lang,'zh-TW');assert.equal(spoken[0].voice.name,'Taiwan');assert.equal(spoken[0].text,'好奇');assert.equal(spoken[0].rate,.65);p.stop();
  await p.play({key:'reading:missing',text:'好',kind:'character'});assert.equal(spoken.length,1);assert(errors.some(e=>e.includes('recording')));
+ // A reading alone is spoken through its same-sound single-reading stand-in, not the example word (覺 jiào → 較).
+ p.stop();await p.play({key:'reading:jue-jiao',text:'覺',kind:'character',cue:{text:'睡覺'},soundAlike:'較'});assert.equal(spoken.at(-1).text,'較');p.stop();
  globalThis.speechSynthesis={getVoices:()=>[{lang:'zh-CN'}],cancel(){},speak(){throw Error('Must not use an unapproved locale');},addEventListener(_,fn){queueMicrotask(fn);},removeEventListener(){}};
  const p2=createPlayer({onError:e=>errors.push(e)});await p2.play({key:'sentence:test',text:'但是，她自己快樂嗎？',kind:'sentence'});assert(errors.some(e=>e.includes('No Taiwan Mandarin voice')));
  let resolvers=[];globalThis.fetch=()=>new Promise(r=>{resolvers.push(r);});const p3=createPlayer({onError:e=>errors.push(e)}),pending=p3.play({key:'reading:hao-3',text:'好',kind:'character'});p3.stop();for(const resolve of resolvers)resolve({ok:true,json:async()=>({entries:{'reading:hao-3':{src:'./audio/2727.mp3'}}})});await pending;assert.equal(played.length,1);

@@ -1,5 +1,7 @@
 // Applies the team review Sheet (「一字多音平台｜學習內容資料庫」) to the platform content.
-// Input: content/sheet/字與讀音.json, 生詞.json, 例句.json — each { tab, header, rows } copied from the Sheet tabs of the same name.
+// Input: content/sheet/字與讀音.json, 生詞.json, 例句.json — each { tab, header, rows } copied from the Sheet tabs of the same name,
+// and content/tbcl2026-heteronyms.json (教育部審訂表 × TBCL 漢字表 × 2026 詞表; built in work/rebuild-20261203-moe).
+// Characters and readings that are in the Sheet but not yet in the catalog are added; 2026 word examples fill each reading.
 // Output: content/team-content-catalog.json, dist/team-content-catalog.{json,mjs}, content/sentence-annotations.json.
 // Then run: node build-sentence-annotations.mjs && node tests.mjs
 // Usage: node apply-sheet.mjs   (fails if a Sheet row cannot be matched to a character, reading or sentence)
@@ -13,28 +15,64 @@ const tab = async name => {
   const { header, rows } = await read(`content/sheet/${name}.json`);
   return rows.map(row => Object.fromEntries(header.map((key, i) => [key, String(row[i] ?? '').trim()])));
 };
-const zyBase = zhuyin => String(zhuyin).replace(/（限讀）/, '').trim();
+const zyBase = zhuyin => String(zhuyin).replace(/（限讀）|（語）|（讀）/, '').trim();
+const WORDS_PER_READING = 8; // the lesson uses up to 4; keep a few spares for the character check
 const isLevel = level => /^第[1-7]\*?級$/.test(level);
 
 const catalog = await read('content/team-content-catalog.json');
 const annotations = await read('content/sentence-annotations.json');
 const [readingRows, wordRows, sentenceRows] = await Promise.all(['字與讀音', '生詞', '例句'].map(tab));
 const byChar = new Map(catalog.characters.map(c => [c.char, c]));
+const heteronyms = new Map((await read('content/tbcl2026-heteronyms.json')).characters.map(c => [c.char, c]));
 const problems = [];
-const counts = { readings: 0, meanings: 0, decisions: 0, words: 0, demoWords: 0, addedWords: 0, sentences: 0, newSentences: 0 };
+const counts = { addedCharacters: 0, addedReadings: 0, added2026Words: 0, autoThemes: 0, readings: 0, meanings: 0, decisions: 0, words: 0, demoWords: 0, addedWords: 0, sentences: 0, newSentences: 0 };
 const { CHARACTERS: DEMO } = await import('./dist/content.mjs');
 const demoWords = new Set(DEMO.flatMap(c => c.readings.flatMap(r => r.words.map(w => `${c.char}|${w.text}`))));
 catalog.demoWordOverrides = {};
 
 // 字與讀音: one row per character reading, keyed by 字 + 讀音序.
 for (const row of readingRows) {
-  const reading = byChar.get(row['字'])?.readings.find(r => r.order === row['讀音序']);
+  let character = byChar.get(row['字']);
+  const source = heteronyms.get(row['字']);
+  if (!character && source) {
+    character = { id: `char-${row['字']}`, char: row['字'], level: row['字級'], spokenFrequency: source.spokenFrequency, writtenFrequency: source.writtenFrequency, dictionaryExamples: '', dictionaryPage: '', notes: '2026-12-03 依教育部審訂表重新比對後新增', themes: null, readings: [] };
+    catalog.characters.push(character); byChar.set(character.char, character); counts.addedCharacters++;
+  }
+  let reading = character?.readings.find(r => r.order === row['讀音序']);
+  if (character && !reading && source?.readings.some(r => r.order === row['讀音序'])) {
+    reading = { id: `${row['字']}-${row['讀音序']}`, order: row['讀音序'], zhuyin: row['注音'], pinyin: row['拼音'], officialExamples: '', dictionaryPage: '', words: [] };
+    character.readings.push(reading); character.readings.sort((a, b) => Number(a.order) - Number(b.order)); counts.addedReadings++;
+  }
   if (!reading) { problems.push(`字與讀音: ${row['字']} reading ${row['讀音序']} not in catalog`); continue; }
+  if (row['字級']) character.level = row['字級'];
+  if (row['系統建議']) reading.systemSuggestion = row['系統建議'];
   if (zyBase(reading.zhuyin) !== zyBase(row['注音'])) problems.push(`字與讀音: ${row['字']} ${row['讀音序']} zhuyin ${row['注音']} ≠ catalog ${reading.zhuyin}`);
   if (row['拼音']) reading.pinyin = row['拼音'];
   if (row['英文意思']) { reading.meaning = row['英文意思']; counts.meanings++; }
   if (row['團隊決定']) { reading.teamDecision = row['團隊決定']; counts.decisions++; } else delete reading.teamDecision;
   counts.readings++;
+}
+
+// TBCL 2026 word examples for every taught reading. The Sheet's 生詞 tab (next) then corrects them like any other word.
+for (const character of catalog.characters) {
+  const source = heteronyms.get(character.char);
+  if (!source) continue;
+  for (const reading of character.readings) {
+    // Only readings the platform teaches (團隊決定, else 系統建議 = 核心教學) get extra words; rerun after the team changes a decision.
+    if ((reading.teamDecision || reading.systemSuggestion) !== '核心教學') continue;
+    const words = source.readings.find(r => r.order === reading.order)?.words || [];
+    for (const word of words) {
+      if (reading.words.length >= WORDS_PER_READING) break;
+      if (reading.words.some(w => w.text === word.text) || demoWords.has(`${character.char}|${word.text}`)) continue;
+      reading.words.push({ text: word.text, zhuyin: word.zhuyin, pinyin: word.pinyin, level: word.level, partOfSpeech: word.partOfSpeech || '', gloss: word.gloss || '', sentence: word.sentence || '', source: 'TBCL 2026 詞表', readingMatchStatus: '已對應｜2026 詞表注音與教育部審定音一致', contentStatus: '2026 詞表詞例｜待團隊校稿' });
+      counts.added2026Words++;
+    }
+  }
+  // Topic suggestions from the 2026 word list's 情境 column, only where no editorial topics exist yet.
+  if (!character.themes?.themes?.length && source.autoThemes.length) {
+    character.themes = { themes: source.autoThemes, subthemes: Object.entries(source.autoThemeWords).map(([t, ws]) => `${t}：${ws.join('、')}`).join('；'), status: '初步建議｜依 2026 詞表情境自動對應', notes: '依核心讀音的 2026 詞表詞例「情境」欄對應主題參考架構；待團隊覆核。' };
+    counts.autoThemes++;
+  }
 }
 
 // 生詞: one row per character + reading + word. Platform shows the actual (sandhi) pronunciation from TBCL 2026.
@@ -95,7 +133,8 @@ for (const row of sentenceRows) {
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 
 const all = catalog.characters.flatMap(c => c.readings.flatMap(r => r.words));
-catalog.counts = { ...catalog.counts, matchedWords: all.length, allWordEntries: all.length + catalog.unmatchedWords.length, unmatchedWords: catalog.unmatchedWords.length };
+const taught = c => c.readings.filter(r => (r.teamDecision || r.systemSuggestion) === '核心教學').length;
+catalog.counts = { ...catalog.counts, characters: catalog.characters.length, readings: catalog.characters.reduce((n, c) => n + c.readings.length, 0), platformCharacters: catalog.characters.filter(c => taught(c) >= 2).length, platformReadings: catalog.characters.filter(c => taught(c) >= 2).reduce((n, c) => n + taught(c), 0), themeDraftCharacters: catalog.characters.filter(c => c.themes?.themes?.length).length, pendingTheme: catalog.characters.filter(c => !c.themes?.themes?.length).length, matchedWords: all.length, allWordEntries: all.length + catalog.unmatchedWords.length, unmatchedWords: catalog.unmatchedWords.length };
 catalog.source = { ...catalog.source, sheets: ['字與讀音', '生詞', '例句'], wordList: 'TBCL 華語文詞表 2026 修訂版 (CC BY 4.0)', generatedAt: new Date().toISOString() };
 
 const json = JSON.stringify(catalog, null, 2);
